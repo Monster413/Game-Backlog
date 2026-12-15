@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game backlog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#080c33;--ink:#f2f5ff;--muted:#a9b6f5;--line:#8fa2ff;--accent:#ffd75e;--on-accent:#1b1b4b;
+  --win-a:#1c2fa6;--win-b:#0a1260;
+  --backlog:#9aa6e0;--playing:#5fd0ff;--paused:#ffc94a;--done:#6fe3a0;--dropped:#ff7b8a;
+  --font:"DotGothic16","MS Gothic","Osaka-Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{background:var(--bg) linear-gradient(180deg,#080c33 0,#111b78 100%) fixed;min-height:100%}
+body{margin:0 auto;color:var(--ink);font:400 1.05rem/1.55 var(--font);padding:clamp(1rem,4vw,3rem) clamp(1rem,4vw,2rem);max-width:56rem;text-shadow:1px 1px 0 #000}
+h1{font:400 clamp(2.4rem,9vw,4.2rem)/1 var(--font);margin:0 0 .7rem;color:#fff;letter-spacing:.02em;text-shadow:4px 4px 0 #2a3ab8}
+.sub{color:var(--muted);margin:0 0 1.25rem}
+.spread{display:flex;height:1.2rem;border:3px solid #fff;border-radius:4px;overflow:hidden;background:#000;margin-bottom:1rem;box-shadow:0 0 0 2px #2a3ab8}
+.spread i{display:block;position:relative;transition:flex .3s}
+.spread i::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 6px,rgba(0,0,0,.28) 6px 8px)}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem;margin-bottom:1.25rem}
+.chip{font:inherit;color:var(--ink);background:transparent;border:2px solid transparent;border-radius:4px;padding:.2rem .7rem;cursor:pointer;display:inline-flex;align-items:center;gap:.45rem;text-shadow:inherit}
+.chip:hover{border-color:var(--line)}
+.chip[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:rgba(0,0,0,.3)}
+.chip[aria-pressed=true]::before{content:"\25B6";font-size:.8em}
+.chip b{font-weight:400;color:var(--muted)}
+.dot{width:.7rem;height:.7rem;border-radius:1px;border:1px solid #fff}
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.25rem}
+input,select,textarea,button{font:inherit;color:inherit}
+input,select,textarea{color:var(--ink);background:#050a3a;border:2px solid var(--line);border-radius:4px;padding:.5rem .65rem;width:100%}
+.tools input[type=search]{flex:1 1 12rem}
+.tools select{width:auto}
+.btn{background:var(--accent);color:var(--on-accent);border:2px solid #fff;border-radius:4px;padding:.5rem 1.1rem;cursor:pointer;text-shadow:none;box-shadow:0 3px 0 #8a6a00}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #8a6a00}
+.btn.quiet{background:transparent;color:var(--ink);border-color:var(--line);box-shadow:none;text-shadow:1px 1px 0 #000}
+.btn.quiet:hover{border-color:var(--accent);color:var(--accent)}
+.btn.small{padding:.2rem .65rem;font-size:.9rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ul{list-style:none;margin:0;padding:0}
+.row,.empty,dialog{background:linear-gradient(180deg,var(--win-a),var(--win-b));border:3px solid #fff;border-radius:6px;box-shadow:0 0 0 2px #2a3ab8,0 4px 0 2px rgba(0,0,0,.5)}
+.row{--c:var(--backlog);position:relative;display:grid;grid-template-columns:1fr auto auto;gap:.35rem 1rem;align-items:center;border-left:10px solid var(--c);padding:.8rem 1rem .8rem 2rem;margin-bottom:.9rem}
+.row::before{content:"\25B6";position:absolute;left:.7rem;top:.85rem;color:var(--accent);visibility:hidden}
+.row:hover::before,.row:focus-within::before{visibility:visible}
+.row h2{font:400 1.3rem/1.2 var(--font);margin:0;color:#fff}
+.meta{color:var(--muted);font-size:.9rem;margin-top:.15rem}
+.meta span+span{margin-left:.9rem}
+.hi{color:var(--accent)}
+.row select{width:auto;padding:.25rem .45rem;border-color:var(--c);font-size:.95rem}
+.acts{display:flex;gap:.4rem}
+.notes{grid-column:1/-1;color:var(--muted);font-size:.95rem;margin:0;white-space:pre-wrap}
+.empty{padding:2rem 1rem;text-align:center;color:var(--muted)}
+footer{margin-top:2rem;padding-top:1.25rem;border-top:2px dashed var(--line);display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+footer p{flex:1 1 14rem;margin:0;color:var(--muted);font-size:.9rem}
+dialog{color:var(--ink);padding:1.5rem;width:min(30rem,92vw)}
+dialog::backdrop{background:rgba(0,0,12,.72)}
+dialog h2{font:400 1.6rem var(--font);margin:0 0 1rem;color:#fff}
+label{display:block;font-size:.95rem;margin-bottom:.9rem}
+label>*{margin-top:.25rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.end{display:flex;justify-content:flex-end;gap:.6rem;margin-top:.5rem}
+@media (max-width:640px){.row{grid-template-columns:1fr auto}.acts{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){.spread i{transition:none}.btn:active{transform:none}}
+
+.stats{display:flex;flex-wrap:wrap;gap:.4rem 2.2rem;margin:0 0 1.25rem}
+.stats div{display:flex;flex-direction:column}
+.stats b{font:700 1.7rem/1.1 var(--display,var(--font));letter-spacing:-.01em}
+.stats span,.count,summary{color:var(--muted);font-size:.9rem}
+summary{cursor:pointer;margin-bottom:.2rem}summary:hover{color:var(--ink)}
+#by{margin-bottom:1.25rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:.8rem}
+.cols h3{font:inherit;margin:0 0 .4rem}
+.bar{display:grid;grid-template-columns:8rem 1fr auto;gap:.6rem;align-items:center;width:100%;background:none;border:0;padding:.15rem 0;text-align:left;cursor:pointer;font-size:.9rem;color:var(--ink);text-shadow:inherit}
+.bar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar:hover span,.bar[aria-pressed=true] span{color:var(--accent)}
+.bar u{display:block;height:.55rem;border-radius:99px;background:rgba(128,128,128,.28);overflow:hidden;text-decoration:none}
+.bar i{display:block;height:100%;background:var(--accent)}
+.bar em{font-style:normal;color:var(--muted);min-width:4.5rem;text-align:right}
+.count{margin:0 0 .6rem}
+@media (max-width:640px){.cols{grid-template-columns:1fr}}
+.stats b{font-weight:400;text-shadow:2px 2px 0 #2a3ab8}.bar u{border-radius:0;border:1px solid var(--line)}.bar i{border-radius:0}
+</style>
+</head>
+<body>
+<main>
+  <h1>Backlog</h1>
+  <div class="stats" id="stats"></div>
+  <div class="spread" id="bar" role="img" aria-label="Share of games by status"></div>
+  <div class="chips" id="chips"></div>
+  <details id="by"><summary>Hours left by series and console</summary><div class="cols"><div><h3>Series</h3><div id="bySeries"></div></div><div><h3>Console</h3><div id="byPlat"></div></div></div></details>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search title, platform or notes" aria-label="Search games">
+    <select id="fPlat" aria-label="Filter by console"></select>
+    <select id="fSeries" aria-label="Filter by series"></select>
+    <select id="sort" aria-label="Sort games">
+      <option value="priority">Highest priority</option>
+      <option value="oldest">Oldest purchase</option>
+      <option value="newest">Newest purchase</option>
+      <option value="completed">Recently completed</option>
+      <option value="shortest">Shortest first</option>
+      <option value="title">Title A to Z</option>
+    </select>
+    <button class="btn" id="add">Add game</button>
+  </div>
+  <p class="count" id="count"></p>
+  <ul id="list"></ul>
+  <footer>
+    <p>Saved in this browser only. Export a backup to move your list to another device.</p>
+    <button class="btn quiet small" id="export">Export backup</button>
+    <button class="btn quiet small" id="import">Import backup</button>
+    <input type="file" id="file" accept="application/json" hidden>
+  </footer>
+</main>
+
+<dialog id="dlg">
+  <form id="form">
+    <h2 id="dlgTitle">Add game</h2>
+    <label>Title<input name="title" required maxlength="120"></label>
+    <div class="two">
+      <label>Platform<input name="platform" list="platforms" maxlength="40"></label>
+      <label>Series<input name="series" list="serieslist" maxlength="60"></label>
+    </div>
+    <div class="two">
+      <label>Hours to beat<input name="hours" type="number" min="0" step="0.5" inputmode="decimal"></label>
+      <label>Hours played<input name="actual" type="number" min="0" step="0.5" inputmode="decimal"></label>
+    </div>
+    <div class="two">
+      <label>Date bought<input name="bought" type="date"></label>
+      <label>Status<select name="status" id="statusSel"></select></label>
+    </div>
+    <div class="two">
+      <label>Date started<input name="started" type="date"></label>
+      <label>Date completed<input name="completed" type="date"></label>
+    </div>
+    <label>Priority<select name="priority"><option value="1">High</option><option value="2" selected>Medium</option><option value="3">Low</option></select></label>
+    <label>Notes<textarea name="notes" rows="3" maxlength="500"></textarea></label>
+    <div class="end">
+      <button type="button" class="btn quiet" id="cancel">Cancel</button>
+      <button class="btn" type="submit">Save game</button>
+    </div>
+  </form>
+</dialog>
+<datalist id="serieslist"></datalist>
+<datalist id="platforms"><option>PC</option><option>PS5</option><option>PS4</option><option>PS3</option><option>Switch</option><option>Xbox Series X|S</option><option>Steam Deck</option><option>3DS</option><option>PSP</option><option>Vita</option></datalist>
+
+<script>
+const STATUSES=[["backlog","Backlog"],["playing","Playing"],["paused","Paused"],["done","Completed"],["dropped","Dropped"]];
+const OPEN=["backlog","playing","paused"];
+const PRIO={1:"High priority",2:"",3:"Low priority"};
+const KEY="game-backlog.v2",OLD="game-backlog.v1";
+const GROUPS={PS3:"PlayStation",PS4:"PlayStation",PS5:"PlayStation",Switch:"Switch","3DS":"3DS/DS",DS:"3DS/DS",PC:"PC","Xbox 360":"Xbox 360","Wii U":"Wii U"};
+const SEED=[{"title":"Ace Attorney Trilogy","platform":"Switch","series":"Ace Attorney","hours":66.5,"actual":"","bought":"2025-04-04","status":"backlog"},{"title":"Ace Attorney Investigations Collection","platform":"Switch","series":"Ace Attorney","hours":54,"actual":"","bought":"2025-06-09","status":"backlog"},{"title":"Advance Wars 1 + 2 Reboot Camp","platform":"Switch","series":"Advance Wars","hours":52.5,"actual":"","bought":"2023-10-18","status":"backlog"},{"title":"AI Nirvana Inititiative","platform":"Switch","series":"AI Somnium Files","hours":32,"actual":"","bought":"2022-06-23","status":"backlog"},{"title":"Alan Wake Remastered","platform":"PS4","series":"Remedy Connected Universe","hours":14,"actual":"","bought":"2022-11-22","status":"backlog"},{"title":"Alan Wake 2 Deluxe Edition","platform":"PS5","series":"Remedy Connected Universe","hours":32,"actual":"","bought":"2025-12-14","status":"backlog"},{"title":"Apollo Justice: Ace Attorney Trilogy","platform":"Switch","series":"Ace Attorney","hours":92.5,"actual":"","bought":"2024-07-22","status":"backlog"},{"title":"Armored Core VI: Fires of Rubicon","platform":"PS5","series":"Armored Core","hours":28,"actual":"","bought":"2024-11-21","status":"backlog"},{"title":"Assassin's Creed Mirage","platform":"PS5","series":"Assassin's Creed","hours":22.5,"actual":"","bought":"2025-05-06","status":"backlog"},{"title":"Astral Chain","platform":"Switch","series":"","hours":28,"actual":"","bought":"2020-01-17","status":"backlog"},{"title":"Astro Bot","platform":"","series":"","hours":15,"actual":"","bought":"","status":"backlog"},{"title":"Atelier Rorona DX","platform":"Switch","series":"Atelier","hours":32,"actual":"","bought":"2023-04-23","status":"backlog"},{"title":"Atelier Totori DX","platform":"Switch","series":"Atelier","hours":36,"actual":"","bought":"2023-04-23","status":"backlog"},{"title":"Atelier Meruru DX","platform":"Switch","series":"Atelier","hours":36.5,"actual":"","bought":"2023-04-23","status":"backlog"},{"title":"A Plague Tale: Requiem","platform":"PS5","series":"Plague Tale","hours":19.5,"actual":"","bought":"2023-08-22","status":"backlog"},{"title":"Avatar: Fronteirs of Pandora","platform":"PS5","series":"","hours":41.5,"actual":"","bought":"2024-11-23","status":"backlog"},{"title":"Batman: Arkham Collection","platform":"PS4","series":"Batman","hours":26.5,"actual":"","bought":"2025-11-30","status":"backlog"},{"title":"Batamn: Arkham Origins","platform":"PC","series":"Batman","hours":22,"actual":"","bought":"2025-12-25","status":"backlog"},{"title":"Bastion","platform":"PC","series":"","hours":9,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Balatro","platform":"PC","series":"","hours":45,"actual":"","bought":"2025-12-25","status":"backlog"},{"title":"Baldr Sky","platform":"PC","series":"Baldr Sky","hours":110,"actual":"","bought":"2026-07-09","status":"backlog"},{"title":"Baldur's Gate 3","platform":"PS5","series":"Baldur's Gate","hours":112,"actual":"","bought":"2023-11-05","status":"backlog"},{"title":"Bayonetta & Vanquish 10th Anniversary","platform":"PS4","series":"","hours":17,"actual":"","bought":"2023-07-14","status":"backlog"},{"title":"Bayonetta 3","platform":"Switch","series":"Bayonetta","hours":18.5,"actual":"","bought":"2022-11-03","status":"backlog"},{"title":"Bayonetta Origins: Cerza and the Lost Demon","platform":"Switch","series":"Bayonetta","hours":18,"actual":"","bought":"2025-02-21","status":"backlog"},{"title":"Bloodborne","platform":"PS4","series":"","hours":44,"actual":"","bought":"2023-02-24","status":"backlog"},{"title":"Bug Fables","platform":"Switch","series":"","hours":36.5,"actual":"","bought":"2022-03-09","status":"backlog"},{"title":"BlazBlue Centralification","platform":"PC","series":"","hours":"","actual":"","bought":"","status":"backlog"},{"title":"BlazBlue Cross Tag Battle","platform":"PC","series":"","hours":8.5,"actual":"","bought":"","status":"backlog"},{"title":"Castlevania: Belmont's Curse","platform":"PS5","series":"","hours":19.5,"actual":"","bought":"2026-11-24","status":"backlog"},{"title":"Celeste","platform":"Switch","series":"","hours":14.5,"actual":"","bought":"2023-07-02","status":"backlog"},{"title":"Chaos;Head Noah","platform":"PC","series":"Science;Adventure","hours":42,"actual":"","bought":"2022-10-30","status":"backlog"},{"title":"Clair Obscur: Expedition 33","platform":"PS5","series":"","hours":44.5,"actual":"","bought":"2025-12-22","status":"backlog"},{"title":"Control Ultimate Edition","platform":"PS4","series":"Remedy Connected Universe","hours":25.5,"actual":"","bought":"2022-12-03","status":"backlog"},{"title":"Crash Bandicoot 4: It's About Time","platform":"PS5","series":"Crash Bandicoot","hours":20.5,"actual":"","bought":"2021-11-21","status":"backlog"},{"title":"Crash Bandicoot N-Sane Trilogy","platform":"Switch","series":"Crash Bandicoot","hours":23.5,"actual":"","bought":"2018-12-28","status":"backlog"},{"title":"Crash Team Racing Nitro Refueled","platform":"Switch","series":"Crash Bandicoot","hours":12,"actual":"","bought":"2019-12-25","status":"backlog"},{"title":"Crisis Core: Final Fantasy VII Reunion","platform":"PS5","series":"Final Fantasy","hours":21,"actual":"","bought":"2023-10-16","status":"backlog"},{"title":"Cuphead","platform":"Switch","series":"","hours":16,"actual":"","bought":"2020-01-28","status":"backlog"},{"title":"Cyberpunk 2077","platform":"PS4","series":"","hours":62.5,"actual":"","bought":"2020-12-25","status":"done","started":"2025-11-25","completed":"2026-01-10"},{"title":"Daganronpa 3","platform":"Switch","series":"Danganronpa","hours":52,"actual":"","bought":"2021-12-03","status":"backlog"},{"title":"Dangronpa S: Ultimate Summer Camp","platform":"Switch","series":"Danganronpa","hours":16.5,"actual":"","bought":"2021-12-03","status":"backlog"},{"title":"Dark Souls 2: Scholar of the First Sin","platform":"PS4","series":"Dark Souls","hours":61.5,"actual":"","bought":"2023-04-08","status":"backlog"},{"title":"Dark Souls 3: Fire Fables Edition","platform":"PS4","series":"Dark Souls","hours":53,"actual":"","bought":"2021-11-04","status":"backlog"},{"title":"Dark Souls Remastered","platform":"Switch","series":"Dark Souls","hours":44,"actual":"","bought":"2020-12-01","status":"backlog"},{"title":"Dead Cells","platform":"PS5","series":"","hours":31.5,"actual":"","bought":"2025-10-09","status":"backlog"},{"title":"Death Stranding 2","platform":"PS5","series":"","hours":64,"actual":"","bought":"2026-11-19","status":"backlog"},{"title":"Dead Space (2023)","platform":"PS5","series":"Dead Space","hours":16,"actual":"","bought":"2025-01-26","status":"backlog"},{"title":"Demon's Souls","platform":"PS5","series":"Dark Souls","hours":32,"actual":"","bought":"2021-11-19","status":"backlog"},{"title":"Devil May Cry 5: Special Edition","platform":"PS5","series":"Devil May Cry","hours":16.5,"actual":"","bought":"2021-11-19","status":"backlog"},{"title":"Digimon Story Cyber Sleuth: Complete Edition","platform":"Switch","series":"Digimon","hours":118,"actual":"","bought":"2023-07-14","status":"backlog"},{"title":"Digimon Survive","platform":"PS4","series":"Digimon","hours":39.5,"actual":"","bought":"2023-08-31","status":"backlog"},{"title":"Disney Epic Mickey: Rebrushed","platform":"PS5","series":"Epic Mickey","hours":14.5,"actual":"","bought":"2026-06-24","status":"backlog"},{"title":"Divinity: Original Sin - Enhanced Edition","platform":"PC","series":"Divinity","hours":83.5,"actual":"","bought":"2025-12-25","status":"backlog"},{"title":"Donkey Kong Bananza","platform":"Switch","series":"Donkey Kong","hours":23,"actual":"","bought":"2025-07-17","status":"backlog"},{"title":"Doom","platform":"Switch","series":"Doom","hours":7.5,"actual":"","bought":"2020-02-25","status":"backlog"},{"title":"Doom 2","platform":"Switch","series":"Doom","hours":10,"actual":"","bought":"2020-02-25","status":"backlog"},{"title":"Doom 3","platform":"Switch","series":"Doom","hours":13,"actual":"","bought":"2020-02-25","status":"backlog"},{"title":"Doom 64","platform":"Switch","series":"Doom","hours":9,"actual":"","bought":"2020-03-25","status":"backlog"},{"title":"Doom Eternal","platform":"PS4","series":"Doom","hours":20,"actual":"","bought":"2022-11-22","status":"backlog"},{"title":"Dragon Age: The Veilguard","platform":"PS5","series":"Dragon Age","hours":62,"actual":"","bought":"2025-05-06","status":"backlog"},{"title":"Dragon Quest Monsters: The Dark Prince","platform":"Switch","series":"Dragon Quest","hours":57.5,"actual":"","bought":"2024-06-13","status":"backlog"},{"title":"Dragon Quest III HD-2D Remake","platform":"PS5","series":"Dragon Quest","hours":44,"actual":"","bought":"2026-03-31","status":"backlog"},{"title":"Dragon Quest VII","platform":"3DS","series":"Dragon Quest","hours":94,"actual":"","bought":"2023-04-23","status":"backlog"},{"title":"Dragont Quest XI","platform":"Switch","series":"Dragon Quest","hours":89.5,"actual":"","bought":"2021-08-10","status":"backlog"},{"title":"Dragon Quest Monsters: Terry's Wonderland 3D","platform":"3DS","series":"Dragon Quest","hours":73,"actual":"","bought":"2025-04-02","status":"backlog"},{"title":"Dragon Quest Monsters 2","platform":"3DS","series":"Dragon Quest","hours":54.5,"actual":"","bought":"2025-04-02","status":"backlog"},{"title":"Dragon Quest Monsters: Joker 3","platform":"3DS","series":"Dragon Quest","hours":52,"actual":"","bought":"2025-04-02","status":"backlog"},{"title":"Eastward","platform":"Switch","series":"","hours":25,"actual":"","bought":"2023-10-16","status":"backlog"},{"title":"Elden Ring","platform":"PS5","series":"","hours":100,"actual":"","bought":"2022-11-09","status":"backlog"},{"title":"Fable Anniversary","platform":"Xbox 360","series":"Fable","hours":20.5,"actual":"","bought":"2023-09-09","status":"backlog"},{"title":"Fallout 4","platform":"PS4","series":"Fallout","hours":82,"actual":"","bought":"2018-09-10","status":"backlog"},{"title":"Fallout New Vegas","platform":"PC","series":"Fallout","hours":59,"actual":"","bought":"2018-06-21","status":"backlog"},{"title":"Fate/Stay Night","platform":"Switch","series":"Fate","hours":76,"actual":60,"bought":"2024-11-25","status":"done","started":"2025-05-26","completed":"2025-07-22"},{"title":"Fate/Hollow Axtaria","platform":"Switch","series":"Fate","hours":53.5,"actual":42,"bought":"2025-08-07","status":"done","started":"2025-11-08","completed":"2025-12-11"},{"title":"Fate/Extella Link","platform":"PS4","series":"Fate","hours":19.5,"actual":"","bought":"2026-03-05","status":"backlog"},{"title":"Final Fantasy Tactics: The Ivalice Chronicles","platform":"PS5","series":"Final Fantasy","hours":46,"actual":"","bought":"2026-03-30","status":"backlog"},{"title":"Final Fantasy I-IV Pixel Remaster","platform":"Switch","series":"Final Fantasy","hours":99,"actual":"","bought":"2023-06-12","status":"backlog"},{"title":"Final Fantasy XIII","platform":"Xbox 360","series":"Final Fantasy","hours":61.5,"actual":"","bought":"2023-03-24","status":"backlog"},{"title":"Final Fantasy XIII-2","platform":"Xbox 360","series":"Final Fantasy","hours":42,"actual":"","bought":"2023-03-24","status":"backlog"},{"title":"Final Fantasy XIII: Lightning Returns","platform":"Xbox 360","series":"Final Fantasy","hours":47.5,"actual":"","bought":"2023-03-24","status":"backlog"},{"title":"Final Fantasy VII","platform":"Switch","series":"Final Fantasy","hours":49.5,"actual":"","bought":"2020-03-17","status":"backlog"},{"title":"Final Fantasy VII Remake Integrade","platform":"PS4","series":"Final Fantasy","hours":48.5,"actual":"","bought":"2022-07-10","status":"backlog"},{"title":"Final Fantasy VII Rebirth","platform":"PS5","series":"Final Fantasy","hours":91.5,"actual":"","bought":"2024-12-14","status":"backlog"},{"title":"Final Fantasy VIII","platform":"Switch","series":"Final Fantasy","hours":53.5,"actual":"","bought":"2021-12-25","status":"backlog"},{"title":"Final Fantasy IX","platform":"PC","series":"Final Fantasy","hours":52.5,"actual":"","bought":"2026-07-09","status":"backlog"},{"title":"Final Fantasy X/X-2 HD","platform":"Switch","series":"Final Fantasy","hours":76,"actual":"","bought":"2019-12-25","status":"backlog"},{"title":"Final Fantasy XII: The Zodiac Age","platform":"Switch","series":"Final Fantasy","hours":62,"actual":"","bought":"2023-06-12","status":"backlog"},{"title":"Final Fantasy XV","platform":"PS4","series":"Final Fantasy","hours":56,"actual":"","bought":"2023-06-12","status":"backlog"},{"title":"Final Fantasy XVI","platform":"PS5","series":"Final Fantasy","hours":57.5,"actual":55,"bought":"2023-10-05","status":"done","started":"2023-10-28","completed":"2023-11-26"},{"title":"Fire Emblem Echoes: Shadows of Valentia","platform":"3DS","series":"Fire Emblem","hours":47,"actual":"","bought":"2022-06-24","status":"backlog"},{"title":"Fire Emblem Engage","platform":"Switch","series":"Fire Emblem","hours":65,"actual":"","bought":"2023-01-20","status":"backlog"},{"title":"Fire Emblem Three Hopes","platform":"Switch","series":"Fire Emblem","hours":56.5,"actual":"","bought":"2022-11-21","status":"backlog"},{"title":"Fire Emblem: Shadow Dragon","platform":"DS","series":"Fire Emblem","hours":25,"actual":55,"bought":"2022-09-19","status":"done","started":"2026-08-02","completed":"2026-08-29"},{"title":"Fire Emblem: New Mystery of the Emblem","platform":"DS","series":"Fire Emblem","hours":24.5,"actual":"","bought":"2025-04-11","status":"backlog"},{"title":"Fire Emblem Fortune's Weave","platform":"Switch","series":"Fire Emblem","hours":126,"actual":218,"bought":"2026-09-17","status":"done","started":"2026-09-17","completed":"2026-12-06"},{"title":"Firewatch","platform":"PC","series":"","hours":4.5,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Gears of War: Reloaded","platform":"PS5","series":"Gears of War","hours":9,"actual":"","bought":"2025-12-30","status":"backlog"},{"title":"Ghost Trick: Phantom Detective","platform":"Switch","series":"","hours":12.5,"actual":"","bought":"2025-04-02","status":"backlog"},{"title":"Ghost of Tsushima Director's Cut","platform":"PS5","series":"","hours":45.5,"actual":"","bought":"2022-11-22","status":"done","started":"2023-03-19","completed":"2023-04-23"},{"title":"Grisaia Trilogy","platform":"Switch","series":"Grisaia","hours":84.5,"actual":"","bought":"2025-04-11","status":"backlog"},{"title":"Grisaia Phantom Trigger 5.5 to 8","platform":"Switch","series":"Grisaia","hours":24.5,"actual":"","bought":"2025-04-12","status":"backlog"},{"title":"God of War Saga","platform":"PS3","series":"God of War","hours":37.5,"actual":"","bought":"2026-04-20","status":"backlog"},{"title":"God of War: Ragnarok","platform":"PS5","series":"God of War","hours":40.5,"actual":"","bought":"2025-09-30","status":"backlog"},{"title":"Hades II","platform":"PC","series":"","hours":36.5,"actual":84,"bought":"2025-09-25","status":"done","started":"2025-09-25","completed":"2025-10-31"},{"title":"Half-Life","platform":"PC","series":"Half-Life","hours":14,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Half-Life 2","platform":"PC","series":"Half-Life","hours":15.5,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Half-Life 2: Episode One","platform":"PC","series":"Half-Life","hours":4,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Half-Life 2: Episode Two","platform":"PC","series":"Half-Life","hours":6,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Half-Life Blue Shift","platform":"PC","series":"Half-Life","hours":3.5,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Half-Life Opposing Force","platform":"PC","series":"Half-Life","hours":6,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Harmonia","platform":"Switch","series":"Key","hours":5.5,"actual":"","bought":"2025-04-11","status":"backlog"},{"title":"Hogwarts Legacy","platform":"PS5","series":"","hours":45.5,"actual":"","bought":"2026-11-24","status":"backlog"},{"title":"Higurashi Rei","platform":"PC","series":"Higurashi","hours":4.5,"actual":5,"bought":"2022-10-30","status":"done","started":"2022-12-27","completed":"2023-01-02"},{"title":"Immortal Fenyx Rising","platform":"PS4","series":"","hours":41,"actual":"","bought":"2021-05-13","status":"backlog"},{"title":"Infamous Collection","platform":"PS3","series":"Infamous","hours":27,"actual":"","bought":"2026-04-20","status":"backlog"},{"title":"Judgement","platform":"PS5","series":"Yakuza","hours":46,"actual":"","bought":"2021-11-24","status":"backlog"},{"title":"Kanon","platform":"Switch","series":"Key","hours":26,"actual":"","bought":"2025-04-10","status":"backlog"},{"title":"Kingdom Hearts: All-In-One Package","platform":"PS4","series":"Kingdom Hearts","hours":146,"actual":"","bought":"2021-12-25","status":"backlog"},{"title":"Kingdom Hearts: Melody of Memory","platform":"PS4","series":"Kingdom Hearts","hours":16.5,"actual":"","bought":"2023-04-08","status":"backlog"},{"title":"Kirby Air Riders","platform":"Switch","series":"Kirby","hours":14.5,"actual":"","bought":"2026-11-24","status":"backlog"},{"title":"Kirby Return to Dreamland Deluxe","platform":"Switch","series":"Kirby","hours":11,"actual":14,"bought":"2023-10-14","status":"done","started":"2025-05-15","completed":"2025-05-25"},{"title":"Last of Us Remastered","platform":"PS4","series":"Last of Us","hours":18,"actual":"","bought":"2020-06-22","status":"dropped"},{"title":"LEGO Star Wars: The Skywalker Saga","platform":"PS5","series":"LEGO","hours":34.5,"actual":"","bought":"","status":"backlog"},{"title":"LEGO Horizon Adventures","platform":"PS5","series":"LEGO","hours":11,"actual":"","bought":"","status":"backlog"},{"title":"Lies of P","platform":"PS5","series":"","hours":36,"actual":"","bought":"2025-06-11","status":"backlog"},{"title":"Like a Dragon: Gaiden","platform":"PS5","series":"Yakuza","hours":21.5,"actual":"","bought":"2025-04-03","status":"backlog"},{"title":"Like a Dragon: Infinite Wealth","platform":"PS5","series":"Yakuza","hours":83,"actual":"","bought":"2024-08-06","status":"backlog"},{"title":"Like a Dragon: Pirate Yakuza in Hawaii","platform":"PS5","series":"Yakuza","hours":32.5,"actual":"","bought":"2025-10-12","status":"backlog"},{"title":"Like a Dragon: Ishin!","platform":"PS5","series":"Yakuza","hours":45,"actual":"","bought":"2024-01-14","status":"backlog"},{"title":"Little Busters","platform":"Switch","series":"Key","hours":74,"actual":"","bought":"2021-12-27","status":"backlog"},{"title":"Live a Live","platform":"Switch","series":"","hours":26.5,"actual":"","bought":"2023-02-14","status":"done","started":"2023-06-14","completed":"2023-06-26"},{"title":"LOH: Trails from Zero","platform":"Switch","series":"Legend of Heroes","hours":62.5,"actual":45,"bought":"2022-09-27","status":"done","started":"2023-01-27","completed":"2023-03-18"},{"title":"LOH: Trails in the Sky","platform":"PC","series":"Legend of Heroes","hours":51,"actual":39.3,"bought":"2021-08-21","status":"done","started":"2022-11-05","completed":"2022-11-19"},{"title":"LOH: Trails in the Sky SC","platform":"PC","series":"Legend of Heroes","hours":70.5,"actual":52,"bought":"2021-08-21","status":"done","started":"2022-11-19","completed":"2022-12-23"},{"title":"LOH: Trails in the Sky the 3rd","platform":"PC","series":"Legend of Heroes","hours":48,"actual":41,"bought":"2021-08-21","status":"done","started":"2022-12-28","completed":"2023-01-27"},{"title":"LOH: Trails of Cold Steel","platform":"PS4","series":"Legend of Heroes","hours":79,"actual":60,"bought":"2023-01-09","status":"done","started":"2023-12-28","completed":"2024-01-14"},{"title":"LOH: Trails of Cold Steel II","platform":"PS4","series":"Legend of Heroes","hours":72,"actual":63,"bought":"2023-07-28","status":"done","started":"2024-01-14","completed":"2024-02-12"},{"title":"LOH: Trails of Cold Steel III","platform":"PS5","series":"Legend of Heroes","hours":97.5,"actual":89,"bought":"2024-02-15","status":"done","started":"2024-02-15","completed":"2024-04-14"},{"title":"LOH: Trails of Cold Steel IV","platform":"PS5","series":"Legend of Heroes","hours":103,"actual":110,"bought":"2024-02-15","status":"done","started":"2024-04-14","completed":"2024-06-21"},{"title":"LOH: Trails to Azure","platform":"Switch","series":"Legend of Heroes","hours":70,"actual":70,"bought":"2023-04-14","status":"done","started":"2023-06-26","completed":"2023-09-18"},{"title":"LOH: Trails into Reverie","platform":"PS5","series":"Legend of Heroes","hours":82.5,"actual":121,"bought":"2023-07-13","status":"done","started":"2024-06-26","completed":"2024-09-01"},{"title":"LOH: Trails through Daybreak","platform":"PS5","series":"Legend of Heroes","hours":91.5,"actual":107,"bought":"2024-07-05","status":"done","started":"2024-09-08","completed":"2024-10-23"},{"title":"LOH: Trails through Daybreak II","platform":"PS5","series":"Legend of Heroes","hours":67.5,"actual":103,"bought":"2025-02-14","status":"done","started":"2025-02-15","completed":"2025-04-19"},{"title":"LOH: Trails Beyond the Horizon","platform":"PS5","series":"Legend of Heroes","hours":79,"actual":114,"bought":"2026-01-17","status":"done","started":"2025-01-17","completed":"2026-03-17"},{"title":"LOH: Trails in the Sky 1st Chapter","platform":"PS5","series":"Legend of Heroes","hours":45.5,"actual":"","bought":"2025-09-19","status":"backlog"},{"title":"LOH: Trails in the Sky 2nd Chapter","platform":"PS5","series":"Legend of Heroes","hours":75.5,"actual":"","bought":"2026-09-17","status":"backlog"},{"title":"Lost Judgment","platform":"PS5","series":"Yakuza","hours":53,"actual":"","bought":"2022-11-22","status":"backlog"},{"title":"LoZ: Echoes of Wisdom","platform":"Switch","series":"Zelda","hours":26.5,"actual":"","bought":"2025-11-24","status":"backlog"},{"title":"LoZ: Skyward Sword","platform":"Switch","series":"Zelda","hours":38.5,"actual":"","bought":"2022-04-12","status":"backlog"},{"title":"LoZ: Link's Awakening","platform":"Switch","series":"Zelda","hours":16.5,"actual":"","bought":"2023-02-12","status":"backlog"},{"title":"LoZ: Tears of the Kingdom","platform":"Switch","series":"Zelda","hours":116,"actual":"","bought":"2023-05-12","status":"backlog"},{"title":"Lunar Remastered Collection","platform":"PS5","series":"Lunar","hours":24.5,"actual":"","bought":"2025-06-01","status":"backlog"},{"title":"Mario & Luigi: Brothership","platform":"Switch","series":"Mario & Luigi","hours":49.5,"actual":"","bought":"2026-04-10","status":"backlog"},{"title":"Mario + Rabbids Sparks of Hope","platform":"Switch","series":"Super Mario","hours":33,"actual":"","bought":"2022-10-20","status":"backlog"},{"title":"Marvel's Guardian of the Galaxy","platform":"PS5","series":"","hours":20,"actual":16,"bought":"2022-11-08","status":"done","started":"2023-06-05","completed":"2023-06-13"},{"title":"Master Detective Archives: Rain Code","platform":"PS5","series":"","hours":38,"actual":"","bought":"2025-03-16","status":"backlog"},{"title":"Mega Man Battle Network Legacy Collection Vol 1","platform":"PS4","series":"Mega Man","hours":68,"actual":"","bought":"2026-01-13","status":"backlog"},{"title":"Mega Man Battle Network Legacy Collection Vol 2","platform":"PS4","series":"Mega Man","hours":63.5,"actual":"","bought":"2026-01-13","status":"backlog"},{"title":"Mega Man 11","platform":"PS4","series":"Mega Man","hours":6.5,"actual":"","bought":"2025-05-05","status":"backlog"},{"title":"Melty Blood Actress Again Current Code","platform":"PC","series":"Melty Blood","hours":9.5,"actual":"","bought":"2025-12-25","status":"backlog"},{"title":"Melty Blood: Type Lumina","platform":"PC","series":"Melty Blood","hours":12,"actual":"","bought":"2026-07-09","status":"backlog"},{"title":"Metal Gear Solid: Master Collection Vol. 1","platform":"PS5","series":"Metal Gear","hours":49.5,"actual":"","bought":"2024-10-08","status":"backlog"},{"title":"Metaphor: ReFantazio","platform":"PS5","series":"","hours":87,"actual":"","bought":"2025-06-17","status":"backlog"},{"title":"Metroid Dread","platform":"Switch","series":"Metroid","hours":11.5,"actual":"","bought":"2021-10-13","status":"backlog"},{"title":"Metroid Prime Remastered","platform":"Switch","series":"Metroid","hours":16,"actual":"","bought":"2023-03-09","status":"backlog"},{"title":"Monster Hunter Rise","platform":"Switch","series":"Monster Hunter","hours":79,"actual":"","bought":"2021-11-19","status":"backlog"},{"title":"Monster Hunter Wold Iceborne","platform":"PS4","series":"Monster Hunter","hours":230,"actual":"","bought":"2021-12-25","status":"backlog"},{"title":"Muv Luv","platform":"PC","series":"Muv Luv","hours":33.5,"actual":31,"bought":"2021-11-01","status":"done","started":"2023-08-27","completed":"2023-09-25"},{"title":"Muv Luv Alternative","platform":"PC","series":"Muv Luv","hours":52,"actual":27.7,"bought":"2023-03-11","status":"done","started":"2023-09-25","completed":"2023-10-13"},{"title":"Muv Luv Photonmelodies","platform":"PC","series":"Muv Luv","hours":34,"actual":"","bought":"2023-03-11","status":"backlog"},{"title":"Muv Luv Photonflowers*","platform":"PC","series":"Muv Luv","hours":7.5,"actual":"","bought":"2023-03-11","status":"backlog"},{"title":"Need for Speed Heat","platform":"PS4","series":"Need for Speed","hours":25,"actual":"","bought":"2022-11-09","status":"backlog"},{"title":"Nier Replicant","platform":"PS4","series":"Nier/Drakengard","hours":40.5,"actual":"","bought":"2022-11-21","status":"backlog"},{"title":"Ni No Kuni II","platform":"Switch","series":"Ni No Kuni","hours":56,"actual":"","bought":"2021-12-22","status":"backlog"},{"title":"Nioh Collection","platform":"PS5","series":"Nioh","hours":160,"actual":"","bought":"2023-06-26","status":"backlog"},{"title":"No More Heroes","platform":"Switch","series":"No More Heroes","hours":13.5,"actual":"","bought":"2021-06-21","status":"backlog"},{"title":"No More Heroes 2","platform":"Switch","series":"No More Heroes","hours":10.5,"actual":"","bought":"2021-06-21","status":"backlog"},{"title":"No More Heroes 3","platform":"PS5","series":"No More Heroes","hours":16.5,"actual":"","bought":"2023-07-14","status":"backlog"},{"title":"Octopath Traveler II","platform":"Switch","series":"Octopath Traveler","hours":83,"actual":"","bought":"2023-02-24","status":"backlog"},{"title":"Ori and the Blind Forest","platform":"Switch","series":"Ori","hours":11,"actual":8,"bought":"2020-06-10","status":"done","started":"2024-04-17","completed":"2024-04-20"},{"title":"Ori and the Wills of the Wisps","platform":"Switch","series":"Ori","hours":15.5,"actual":15,"bought":"2023-10-14","status":"done","started":"2024-10-25","completed":"2024-12-18"},{"title":"Pac-Man World: Re-PAC","platform":"PS5","series":"Pac-Man","hours":7,"actual":"","bought":"2025-10-21","status":"backlog"},{"title":"Pac-Man World 2: Re-PAC","platform":"PS5","series":"Pac-Man","hours":11.5,"actual":"","bought":"2025-11-23","status":"backlog"},{"title":"Paper Mario: Origami King","platform":"Switch","series":"Paper Mario","hours":32.5,"actual":"","bought":"2021-11-21","status":"backlog"},{"title":"Paper Mario: Thousand Year Door","platform":"Switch","series":"Paper Mario","hours":38,"actual":"","bought":"2025-11-24","status":"backlog"},{"title":"Persona 3 Portable","platform":"Switch","series":"Persona","hours":81,"actual":"","bought":"2023-01-19","status":"backlog"},{"title":"Persona 3 Reload","platform":"PS5","series":"Persona","hours":84,"actual":119,"bought":"2024-02-02","status":"done","started":"2024-10-30","completed":"2024-12-17"},{"title":"Persona 4 Revival","platform":"PS5","series":"Persona","hours":"","actual":"","bought":"2027-02-18","status":"backlog"},{"title":"Persona 5 Tactica","platform":"PS5","series":"Persona","hours":30.5,"actual":"","bought":"2024-02-02","status":"backlog"},{"title":"Pokemon Legends Arceus","platform":"Switch","series":"Pokemon","hours":44.5,"actual":"","bought":"2022-02-10","status":"backlog"},{"title":"Pokemon Violet","platform":"Switch","series":"Pokemon","hours":34.5,"actual":20,"bought":"2022-11-18","status":"done","started":"2022-11-18","completed":"2022-12-09"},{"title":"Portal","platform":"PC","series":"Portal","hours":5,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Portal 2","platform":"PC","series":"Portal","hours":13.5,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Prince of Persia: The Lost Crown","platform":"PS5","series":"Prince of Persia","hours":23.5,"actual":"","bought":"2024-10-08","status":"backlog"},{"title":"Professor Layton and the Curious Village","platform":"DS","series":"Professor Layton","hours":13.5,"actual":"","bought":"2023-04-26","status":"backlog"},{"title":"Psychoauts","platform":"PC","series":"Psychonauts","hours":15.5,"actual":"","bought":"2018-12-09","status":"backlog"},{"title":"Red Dead Redepmption","platform":"PS4","series":"Red Dead Redemption","hours":26,"actual":"","bought":"2024-11-23","status":"backlog"},{"title":"Red Dead Redemption 2","platform":"PS4","series":"Red Dead Redemption","hours":83,"actual":"","bought":"2021-11-24","status":"backlog"},{"title":"Resident Evil 2","platform":"PS5","series":"Resident Evil","hours":15.5,"actual":"","bought":"2025-05-03","status":"backlog"},{"title":"Resident Evil 3","platform":"PS5","series":"Resident Evil","hours":7.5,"actual":"","bought":"2025-05-03","status":"backlog"},{"title":"Resident Evil 4 Remake","platform":"PS5","series":"Resident Evil","hours":21.5,"actual":"","bought":"2024-10-24","status":"backlog"},{"title":"Resident Evil 7: Gold Edition","platform":"PS5","series":"Resident Evil","hours":16.5,"actual":"","bought":"2025-04-29","status":"backlog"},{"title":"Rewrite+","platform":"PC","series":"Key","hours":50.5,"actual":"","bought":"2025-12-25","status":"backlog"},{"title":"Rewrite Harvest festa!","platform":"PC","series":"Key","hours":26,"actual":"","bought":"2025-12-25","status":"backlog"},{"title":"Ratchet & Clank Collection","platform":"PS3","series":"Ratchet & Clank","hours":46,"actual":"","bought":"2026-04-20","status":"backlog"},{"title":"Ratchet & Clank: Rift Apart","platform":"PS5","series":"Ratchet & Clank","hours":14.5,"actual":"","bought":"2024-09-04","status":"backlog"},{"title":"Returnal","platform":"PS5","series":"","hours":30.5,"actual":"","bought":"2022-11-22","status":"backlog"},{"title":"Romancing Saga 2: Revenge of the Seven","platform":"PS5","series":"SaGa","hours":55.5,"actual":"","bought":"2025-04-16","status":"backlog"},{"title":"Rockman EXE Operate Shooting Star","platform":"DS","series":"Mega Man","hours":14.5,"actual":"","bought":"2025-04-11","status":"backlog"},{"title":"Saros","platform":"PS5","series":"","hours":22.5,"actual":"","bought":"2026-11-24","status":"backlog"},{"title":"Scarlet Nexus","platform":"PS5","series":"","hours":35.5,"actual":"","bought":"2023-08-22","status":"backlog"},{"title":"Shin Megami Tensei: Devil Survivor Overclocked","platform":"3DS","series":"Shin Megami Tensei","hours":55.5,"actual":"","bought":"2023-04-27","status":"backlog"},{"title":"Shin Megami Tensei III Nocturne HD","platform":"PS4","series":"Shin Megami Tensei","hours":62,"actual":"","bought":"2024-12-03","status":"backlog"},{"title":"Shin Megami Tensei IV","platform":"3DS","series":"Shin Megami Tensei","hours":62,"actual":"","bought":"2023-04-27","status":"backlog"},{"title":"Shin Megami Tensei V","platform":"Switch","series":"Shin Megami Tensei","hours":69,"actual":"","bought":"2021-11-11","status":"dropped"},{"title":"Shin Megami Tensei V: Vengance","platform":"PS5","series":"Shin Megami Tensei","hours":68,"actual":"","bought":"2024-11-21","status":"backlog"},{"title":"Split Fiction","platform":"PS5","series":"","hours":15,"actual":"","bought":"2026-11-16","status":"backlog"},{"title":"Spider Man 2","platform":"PS5","series":"Spider Man","hours":19.5,"actual":25,"bought":"2023-10-20","status":"done","started":"2023-10-20","completed":"2023-10-28"},{"title":"Stranger of Paradise Final Fantasy Origin","platform":"PS5","series":"Final Fantasy","hours":29.5,"actual":"","bought":"2023-10-11","status":"backlog"},{"title":"Stella Glow","platform":"3DS","series":"","hours":56,"actual":"","bought":"2023-04-26","status":"backlog"},{"title":"Stellar Blade","platform":"PS5","series":"","hours":37.5,"actual":"","bought":"2025-11-23","status":"backlog"},{"title":"Sonic x Shadow Generations","platform":"PS5","series":"Sonic","hours":11,"actual":"","bought":"2025-11-30","status":"backlog"},{"title":"Sonic Generations","platform":"PC","series":"Sonic","hours":10.5,"actual":"","bought":"2017-07-04","status":"dropped"},{"title":"Sonic Fronteirs","platform":"PS5","series":"Sonic","hours":21.5,"actual":"","bought":"2024-07-17","status":"backlog"},{"title":"Sonic Superstars","platform":"PS5","series":"Sonic","hours":9.5,"actual":"","bought":"2026-02-10","status":"backlog"},{"title":"Soul Hackers 2","platform":"PS5","series":"Shin Megami Tensei","hours":48,"actual":"","bought":"2022-11-22","status":"backlog"},{"title":"Splatoon Raiders","platform":"Switch","series":"Splatoon","hours":21,"actual":"","bought":"2026-07-23","status":"backlog"},{"title":"Spyro Reginited Trilogy","platform":"Switch","series":"Spyro","hours":26.5,"actual":"","bought":"2019-12-25","status":"backlog"},{"title":"Star Ocean: The Divine Force","platform":"PS5","series":"Star Ocean","hours":47,"actual":"","bought":"2023-10-16","status":"backlog"},{"title":"Star Ocean: The Second Story R","platform":"PS5","series":"Star Ocean","hours":34,"actual":"","bought":"2026-06-03","status":"backlog"},{"title":"Star Wars Jedi Fallen Order","platform":"PS5","series":"","hours":22,"actual":"","bought":"2021-11-24","status":"backlog"},{"title":"Star Wars Jedi Survivor","platform":"PS5","series":"","hours":33.5,"actual":"","bought":"2024-11-29","status":"backlog"},{"title":"Stray","platform":"PS5","series":"","hours":6.5,"actual":"","bought":"2024-04-13","status":"backlog"},{"title":"Steam World Dig 2","platform":"PC","series":"Steam World","hours":10,"actual":"","bought":"","status":"backlog"},{"title":"Suikoden I & II HD Remaster","platform":"PS5","series":"Suikoden","hours":50,"actual":"","bought":"2025-11-30","status":"backlog"},{"title":"Super Mario Wonder","platform":"Switch","series":"Super Mario","hours":11.5,"actual":10,"bought":"2023-10-21","status":"done","started":"2023-12-01","completed":"2023-12-08"},{"title":"Super Mario 3D All Stars","platform":"Switch","series":"Super Mario","hours":49,"actual":"","bought":"2020-09-18","status":"backlog"},{"title":"Super Mario RPG","platform":"Switch","series":"Super Mario","hours":14.5,"actual":"","bought":"2024-11-19","status":"backlog"},{"title":"Super Monkey Ball Banana Mania","platform":"Switch","series":"Monkey Ball","hours":12.5,"actual":"","bought":"2022-11-10","status":"backlog"},{"title":"Super Monkey Ball Banana Rumble","platform":"Switch","series":"Monkey Ball","hours":7,"actual":"","bought":"2024-11-23","status":"backlog"},{"title":"Super Robot Wars V","platform":"Switch","series":"Super Robot Wars","hours":57,"actual":"","bought":"2025-04-02","status":"backlog"},{"title":"Taiko no Tatsujin: Rhythm Festival","platform":"Switch","series":"Taiko no Tatsujin","hours":10.5,"actual":"","bought":"2023-08-22","status":"backlog"},{"title":"Taiko no Tatsujin: Rhythmic Adventure Pack","platform":"Switch","series":"Taiko no Tatsujin","hours":15,"actual":"","bought":"2025-04-02","status":"backlog"},{"title":"Tales of Graces f Remastered","platform":"PS5","series":"Tales","hours":55,"actual":"","bought":"2025-10-12","status":"backlog"},{"title":"Tales of Xillia Remastered","platform":"PS5","series":"Tales","hours":40,"actual":"","bought":"2026-02-27","status":"backlog"},{"title":"Tomb Raider","platform":"PC","series":"Tomb Raider","hours":15.5,"actual":"","bought":"","status":"backlog"},{"title":"The Binding of Issac: Rebirth","platform":"PC","series":"","hours":50,"actual":"","bought":"2026-07-09","status":"backlog"},{"title":"The Blood of Dawnwalker","platform":"PS5","series":"","hours":36,"actual":"","bought":"2026-11-24","status":"backlog"},{"title":"The Walking Dead: The Telltale Definitive Series","platform":"PS4","series":"","hours":46,"actual":"","bought":"2024-10-21","status":"backlog"},{"title":"The Hundred Line: Last Defense Academy","platform":"Switch","series":"","hours":66,"actual":"","bought":"2025-06-09","status":"backlog"},{"title":"The Shell Part I","platform":"PC","series":"Kara no Shoujo","hours":23.5,"actual":19.1,"bought":"2025-10-04","status":"done"},{"title":"The Shell Part II","platform":"PC","series":"Kara no Shoujo","hours":46,"actual":"","bought":"2025-10-04","status":"backlog"},{"title":"The Shell Part III","platform":"PC","series":"Kara no Shoujo","hours":29,"actual":"","bought":"2025-10-04","status":"backlog"},{"title":"Tokyo Mirage Sessions #FE Encore","platform":"Switch","series":"","hours":50,"actual":"","bought":"2022-02-15","status":"backlog"},{"title":"Trials of Mana","platform":"PS4","series":"Mana Series","hours":27,"actual":"","bought":"2021-07-01","status":"backlog"},{"title":"Triangle Stategy","platform":"Switch","series":"","hours":48.5,"actual":"","bought":"2022-03-04","status":"backlog"},{"title":"Troubleshooter: Abandoned Children","platform":"PC","series":"","hours":109,"actual":"","bought":"2024-07-11","status":"backlog"},{"title":"Tsukuhime: A Piece of Blue Glass","platform":"Switch","series":"","hours":52,"actual":"","bought":"2025-07-10","status":"backlog"},{"title":"Uncharted: Legacy of Thieves Collection","platform":"PS5","series":"Uncharted","hours":25.5,"actual":"","bought":"2026-07-29","status":"backlog"},{"title":"Uncharted Nathan Drake Collection","platform":"PS4","series":"Uncharted","hours":30.5,"actual":"","bought":"2016-12-26","status":"dropped"},{"title":"Undertale","platform":"PC","series":"","hours":11,"actual":"","bought":"2017-07-04","status":"backlog"},{"title":"Unicorn Overlord","platform":"PS5","series":"","hours":62,"actual":"","bought":"2024-07-22","status":"backlog"},{"title":"Utawarerumono: Prelude to the Fallen","platform":"PS4","series":"Utawarerumono","hours":40,"actual":"","bought":"2024-12-03","status":"backlog"},{"title":"Utawarerumono: Mask of Truth","platform":"PS4","series":"Utawarerumono","hours":65.5,"actual":"","bought":"2024-12-03","status":"backlog"},{"title":"Valkyria Chronicles","platform":"Switch","series":"Valkyria Chronicles","hours":38.5,"actual":"","bought":"2020-04-07","status":"backlog"},{"title":"Valkyrie Elysium","platform":"PS5","series":"Valkyrie Profile","hours":19,"actual":"","bought":"2023-10-16","status":"backlog"},{"title":"Witcher: Enhanced Edition","platform":"PC","series":"Witcher","hours":46,"actual":"","bought":"2024-07-11","status":"backlog"},{"title":"Witcher 2: Assasins of Kings","platform":"Xbox 360","series":"Witcher","hours":34.5,"actual":"","bought":"2023-03-27","status":"backlog"},{"title":"Witch on the Holy Night","platform":"Switch","series":"","hours":26,"actual":20,"bought":"2023-02-03","status":"done","started":"2026-04-19","completed":"2026-05-01"},{"title":"Wonderful Everyday - Down the Rabbit-Hole","platform":"PC","series":"","hours":52,"actual":"","bought":"2024-07-11","status":"backlog"},{"title":"Xanadu Next","platform":"PC","series":"","hours":19,"actual":"","bought":"2024-07-11","status":"backlog"},{"title":"Xenoblade 3","platform":"Switch","series":"Xenoblade","hours":98,"actual":"","bought":"2022-07-29","status":"done","started":"2022-07-28","completed":"2022-09-04"},{"title":"Xenoblade X","platform":"Wii U","series":"Xenoblade","hours":107,"actual":"","bought":"2015-12-31","status":"dropped"},{"title":"Xenoblade X: Definitive Edition","platform":"Switch","series":"Xenoblade","hours":82,"actual":"","bought":"2025-03-20","status":"backlog"},{"title":"Yakuza 0","platform":"PS4","series":"Yakuza","hours":64,"actual":112,"bought":"2020-12-26","status":"done","started":"2025-01-12","completed":"2025-02-12"},{"title":"Yakuza Kiwami","platform":"PS4","series":"Yakuza","hours":33,"actual":52,"bought":"2021-11-24","status":"done","started":"2025-04-14","completed":"2025-05-15"},{"title":"Yakuza Kiwami 2","platform":"PS4","series":"Yakuza","hours":36.5,"actual":71,"bought":"2021-12-25","status":"done","started":"2025-05-17","completed":"2025-08-22"},{"title":"Yakuza 3 Remastered","platform":"PS4","series":"Yakuza","hours":31.5,"actual":76,"bought":"2021-07-18","status":"done","started":"2025-10-18","completed":"2025-11-21"},{"title":"Yakuza Kiwami 3","platform":"PS5","series":"Yakuza","hours":32.5,"actual":"","bought":"2026-12-10","status":"backlog"},{"title":"Yakuza 4 Remastered","platform":"PS4","series":"Yakuza","hours":39.5,"actual":"","bought":"2021-07-18","status":"backlog"},{"title":"Yakuza 5 Remastered","platform":"PS4","series":"Yakuza","hours":64,"actual":"","bought":"2021-07-18","status":"backlog"},{"title":"Yakuza Like a Dragon","platform":"PS5","series":"Yakuza","hours":67.5,"actual":"","bought":"2021-11-24","status":"backlog"},{"title":"Yakuza 6","platform":"PS4","series":"Yakuza","hours":31.5,"actual":"","bought":"2026-01-07","status":"backlog"},{"title":"Yokai Watch","platform":"3DS","series":"Yokai Watch","hours":33,"actual":"","bought":"2021-04-27","status":"backlog"},{"title":"Yokai Watch 4++","platform":"Switch","series":"Yokai Watch","hours":51.5,"actual":"","bought":"2025-04-02","status":"backlog"},{"title":"Yokai Watch Jam: Yo-Kai Academy Y","platform":"Switch","series":"Yokai Watch","hours":40,"actual":"","bought":"2025-04-02","status":"backlog"},{"title":"Yokai Watch Busters 2","platform":"3DS","series":"Yokai Watch","hours":34,"actual":"","bought":"2025-04-10","status":"backlog"},{"title":"Yooka Laylee","platform":"Switch","series":"Yooka Laylee","hours":20.5,"actual":"","bought":"2021-06-07","status":"dropped"},{"title":"Ys Origin","platform":"Switch","series":"Ys","hours":22.5,"actual":"","bought":"2023-04-08","status":"backlog"},{"title":"Ys VI: Ark of Napishtim","platform":"PC","series":"Ys","hours":13,"actual":"","bought":"2023-02-02","status":"backlog"},{"title":"Ys: The Oath in Felghana","platform":"PC","series":"Ys","hours":13.5,"actual":"","bought":"2023-02-02","status":"backlog"},{"title":"Ys I & II Chronicles","platform":"PC","series":"Ys","hours":17,"actual":"","bought":"2023-02-02","status":"backlog"},{"title":"Ys VIII: Lacrimosa of Dana","platform":"PS5","series":"Ys","hours":50.5,"actual":"","bought":"2023-10-16","status":"backlog"},{"title":"Ys Seven","platform":"PC","series":"Ys","hours":27.5,"actual":"","bought":"2023-02-02","status":"backlog"}];
+const BLANK={platform:"",series:"",hours:"",actual:"",bought:"",started:"",completed:"",notes:"",priority:2};
+const $=id=>document.getElementById(id);
+const uid=()=>(crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random()));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=(n,d=0)=>n.toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d});
+const group=g=>GROUPS[g.platform]||g.platform||"No platform";
+const series=g=>g.series||"No series";
+
+function load(){
+  try{const s=localStorage.getItem(KEY);if(s)return JSON.parse(s)}catch(e){}
+  const base=SEED.map(g=>({...BLANK,...g,id:uid(),added:Date.now()}));
+  try{JSON.parse(localStorage.getItem(OLD)||"[]").forEach(o=>{
+    const m=base.find(g=>g.title.toLowerCase()===String(o.title).toLowerCase());
+    if(!m)base.push({...BLANK,...o});else if(o.status&&o.status!=="backlog")m.status=o.status;
+  })}catch(e){}
+  return base;
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(games))}catch(e){alert("Couldn't save to this browser. Export a backup to keep your list.")}}
+
+let games=load(),filter="all",editing=null;
+try{
+  if(!localStorage.getItem("game-backlog.dates1")){
+    SEED.forEach(s=>{
+      const g=(s.started||s.completed)&&games.find(x=>x.title===s.title);
+      if(g){if(!g.started&&s.started)g.started=s.started;if(!g.completed&&s.completed)g.completed=s.completed}
+    });
+    localStorage.setItem("game-backlog.dates1","1");
+  }
+}catch(e){}
+save();
+
+function keepSelect(el,opts,all){
+  const v=el.value||"all";
+  el.innerHTML=`<option value="all">${all}</option>`+opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join("");
+  el.value=opts.includes(v)?v:"all";
+}
+function bars(entries,key,active){
+  const max=entries.length?entries[0][1]||1:1;
+  return entries.map(([k,h])=>`<button class="bar" data-k="${key}" data-v="${esc(k)}" aria-pressed="${active===k}"><span>${esc(k)}</span><u><i style="width:${Math.max(2,h/max*100)}%"></i></u><em>${fmt(h)} h</em></button>`).join("")||`<p class="count">Nothing left to play.</p>`;
+}
+function ageText(g){
+  if(!g.bought||!OPEN.includes(g.status))return "";
+  const d=new Date(g.bought+"T00:00:00"),days=Math.floor((Date.now()-d)/864e5);
+  return days<0?`Pre-order, ${d.toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric"})}`:`Owned ${fmt(days)} days`;
+}
+function startText(g){
+  return g.started?`Started ${new Date(g.started+"T00:00:00").toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric"})}`:"";
+}
+function doneText(g){
+  if(g.status!=="done"||!g.completed)return "";
+  return `Completed ${new Date(g.completed+"T00:00:00").toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric"})}`;
+}
+function hoursText(g){
+  if(g.actual!=="")return `${g.actual} hours played`+(g.hours!==""?` (${g.hours} est.)`:"");
+  return g.hours!==""?`${g.hours} hours to beat`:"";
+}
+
+function render(){
+  const counts=Object.fromEntries(STATUSES.map(([k])=>[k,0]));
+  games.forEach(g=>counts[g.status]=(counts[g.status]||0)+1);
+  const left=games.filter(g=>OPEN.includes(g.status));
+  const hrs=left.reduce((a,g)=>a+(+g.hours||0),0);
+  $("stats").innerHTML=[[fmt(left.length),"games left",""],[fmt(hrs),"hours left",""],[fmt(hrs/24,1),"days of nonstop play",""]]
+    .map(([v,l,t])=>`<div title="${t}"><b>${v}</b><span>${l}</span></div>`).join("");
+  $("bar").innerHTML=STATUSES.filter(([k])=>counts[k]).map(([k,l])=>`<i style="flex:${counts[k]};background:var(--${k})" title="${l}: ${counts[k]}"></i>`).join("");
+  $("chips").innerHTML=[["all","All",games.length],...STATUSES.map(([k,l])=>[k,l,counts[k]])]
+    .map(([k,l,n])=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}"><span class="dot" style="background:var(--${k},var(--ink))"></span>${l} <b>${n}</b></button>`).join("");
+
+  const plats=[...new Set(games.map(group))].sort(),sers=[...new Set(games.map(series))].sort((a,b)=>a.localeCompare(b));
+  keepSelect($("fPlat"),plats,"All consoles");keepSelect($("fSeries"),sers,"All series");
+  $("serieslist").innerHTML=sers.filter(s=>s!=="No series").map(s=>`<option value="${esc(s)}">`).join("");
+  const sum=key=>{const m={};left.forEach(g=>{const k=key(g);m[k]=(m[k]||0)+(+g.hours||0)});return Object.entries(m).sort((a,b)=>b[1]-a[1])};
+  $("bySeries").innerHTML=bars(sum(series).slice(0,10),"series",$("fSeries").value);
+  $("byPlat").innerHTML=bars(sum(group),"plat",$("fPlat").value);
+
+  const q=$("q").value.trim().toLowerCase(),sort=$("sort").value,fp=$("fPlat").value,fs=$("fSeries").value;
+  let rows=games.filter(g=>(filter==="all"||g.status===filter)&&(fp==="all"||group(g)===fp)&&(fs==="all"||series(g)===fs)
+    &&(!q||[g.title,g.platform,g.series,g.notes].join(" ").toLowerCase().includes(q)));
+  const byTitle=(a,b)=>a.title.localeCompare(b.title),date=(g,miss)=>g.bought||miss;
+  rows.sort({
+    priority:(a,b)=>a.priority-b.priority||byTitle(a,b),
+    oldest:(a,b)=>date(a,"9").localeCompare(date(b,"9"))||byTitle(a,b),
+    newest:(a,b)=>date(b,"").localeCompare(date(a,""))||byTitle(a,b),
+    completed:(a,b)=>(b.completed||"").localeCompare(a.completed||"")||byTitle(a,b),
+    shortest:(a,b)=>((+a.hours||1e9)-(+b.hours||1e9))||byTitle(a,b),
+    title:byTitle
+  }[sort]);
+  $("count").textContent=games.length?`Showing ${rows.length} of ${games.length} games`:"";
+
+  if(!rows.length){
+    $("list").innerHTML=`<li class="empty">${games.length?"No games match. Clear the search or pick another filter.":"Your backlog is empty. Add the first game you want to get to."}</li>`;
+    return;
+  }
+  $("list").innerHTML=rows.map(g=>`
+    <li class="row" style="--c:var(--${g.status})">
+      <div>
+        <h2>${esc(g.title)}</h2>
+        <div class="meta">${[g.platform,g.series,hoursText(g),ageText(g),startText(g),doneText(g)].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join("")}${PRIO[g.priority]?`<span class="${g.priority==1?"hi":""}">${PRIO[g.priority]}</span>`:""}</div>
+      </div>
+      <select data-id="${g.id}" aria-label="Status for ${esc(g.title)}">${STATUSES.map(([k,l])=>`<option value="${k}"${k===g.status?" selected":""}>${l}</option>`).join("")}</select>
+      <div class="acts">
+        <button class="btn quiet small" data-act="edit" data-id="${g.id}">Edit</button>
+        <button class="btn quiet small" data-act="del" data-id="${g.id}">Delete</button>
+      </div>
+      ${g.notes?`<p class="notes">${esc(g.notes)}</p>`:""}
+    </li>`).join("");
+}
+
+const FIELDS=["title","platform","series","hours","actual","bought","started","completed","status","priority","notes"];
+function openDlg(id){
+  editing=id||null;
+  const f=$("form"),g=games.find(x=>x.id===id)||{...BLANK,title:"",status:"backlog"};
+  $("dlgTitle").textContent=id?"Edit game":"Add game";
+  FIELDS.forEach(k=>f.elements[k].value=g[k]??"");
+  $("dlg").showModal();
+  f.elements.title.focus();
+}
+
+$("statusSel").innerHTML=STATUSES.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");
+$("add").onclick=()=>openDlg();
+$("cancel").onclick=()=>$("dlg").close();
+$("form").onsubmit=e=>{
+  e.preventDefault();
+  const f=e.target.elements,num=v=>v===""?"":+v;
+  const data={title:f.title.value.trim(),platform:f.platform.value.trim(),series:f.series.value.trim(),hours:num(f.hours.value),actual:num(f.actual.value),bought:f.bought.value,started:f.started.value,completed:f.completed.value,status:f.status.value,priority:+f.priority.value,notes:f.notes.value.trim()};
+  if(!data.title)return;
+  if(editing){Object.assign(games.find(g=>g.id===editing),data)}
+  else games.push({id:uid(),added:Date.now(),...data});
+  save();$("dlg").close();render();
+};
+$("chips").onclick=e=>{const b=e.target.closest("[data-f]");if(b){filter=b.dataset.f;render()}};
+$("by").onclick=e=>{
+  const b=e.target.closest(".bar");if(!b)return;
+  const sel=$(b.dataset.k==="series"?"fSeries":"fPlat");
+  sel.value=sel.value===b.dataset.v?"all":b.dataset.v;render();
+};
+$("list").onclick=e=>{
+  const b=e.target.closest("[data-act]");if(!b)return;
+  const g=games.find(x=>x.id===b.dataset.id);
+  if(b.dataset.act==="edit")openDlg(g.id);
+  else if(confirm(`Delete "${g.title}" from your backlog?`)){games=games.filter(x=>x!==g);save();render()}
+};
+$("list").onchange=e=>{
+  if(!e.target.dataset.id)return;
+  const g=games.find(g=>g.id===e.target.dataset.id);g.status=e.target.value;
+  const today=new Date().toLocaleDateString("en-CA");
+  if(g.status==="playing"&&!g.started)g.started=today;
+  if(g.status==="done"&&!g.completed)g.completed=today;
+  save();render();
+};
+$("q").oninput=render;$("sort").onchange=render;$("fPlat").onchange=render;$("fSeries").onchange=render;
+
+$("export").onclick=()=>{
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(games,null,2)],{type:"application/json"}));
+  a.download="game-backlog.json";a.click();URL.revokeObjectURL(a.href);
+};
+$("import").onclick=()=>$("file").click();
+$("file").onchange=async e=>{
+  const file=e.target.files[0];e.target.value="";if(!file)return;
+  try{
+    const data=JSON.parse(await file.text());
+    if(!Array.isArray(data)||data.some(g=>!g||typeof g.title!=="string"))throw 0;
+    if(!confirm(`Replace your current list with ${data.length} games from this file?`))return;
+    games=data.map(g=>({...BLANK,id:g.id||uid(),title:g.title,platform:g.platform||"",series:g.series||"",hours:g.hours??"",actual:g.actual??"",bought:g.bought||"",started:g.started||"",completed:g.completed||"",status:STATUSES.some(s=>s[0]===g.status)?g.status:"backlog",priority:[1,2,3].includes(+g.priority)?+g.priority:2,notes:g.notes||"",added:g.added||Date.now()}));
+    save();render();
+  }catch(err){alert("That file isn't a backlog backup. Choose a file made with Export backup.")}
+};
+render();
+</script>
+</body>
+</html>
