@@ -83,10 +83,16 @@ summary{cursor:pointer;margin-bottom:.2rem}summary:hover{color:var(--ink)}
 .count{margin:0 0 .6rem}
 @media (max-width:640px){.cols{grid-template-columns:1fr}}
 .stats b{font-weight:400;text-shadow:2px 2px 0 #2a3ab8}.bar u{border-radius:0;border:1px solid var(--line)}.bar i{border-radius:0}
+
+.stat{font-size:.9rem;padding:.15rem .7rem;border:2px solid var(--c);border-radius:6px;white-space:nowrap}
+.banner{border:2px dashed var(--accent);border-radius:8px;padding:.7rem 1rem;margin-bottom:1.25rem;font-size:.9rem}
+.banner a{color:var(--accent);margin-left:.5rem}
+.view .owner{display:none!important}
 </style>
 </head>
 <body>
 <main>
+  <div class="banner owner" id="banner" hidden><b>Edit mode.</b> Changes are saved in this browser only. When you are done, click Download games.json and upload it to your repo to publish. <a href="#">Exit edit mode</a></div>
   <h1>Backlog</h1>
   <div class="stats" id="stats"></div>
   <div class="spread" id="bar" role="img" aria-label="Share of games by status"></div>
@@ -104,14 +110,16 @@ summary{cursor:pointer;margin-bottom:.2rem}summary:hover{color:var(--ink)}
       <option value="shortest">Shortest first</option>
       <option value="title">Title A to Z</option>
     </select>
-    <button class="btn" id="add">Add game</button>
+    <button class="btn owner" id="add">Add game</button>
   </div>
   <p class="count" id="count"></p>
+  <p class="count" id="notice" hidden></p>
   <ul id="list"></ul>
-  <footer>
-    <p>Saved in this browser only. Export a backup to move your list to another device.</p>
-    <button class="btn quiet small" id="export">Export backup</button>
-    <button class="btn quiet small" id="import">Import backup</button>
+  <footer class="owner">
+    <p>Changes are saved in this browser only. Download games.json and upload it to your repo to publish them.</p>
+    <button class="btn quiet small" id="export">Download games.json</button>
+    <button class="btn quiet small" id="reset">Reload published list</button>
+    <button class="btn quiet small" id="import">Import file</button>
     <input type="file" id="file" accept="application/json" hidden>
   </footer>
 </main>
@@ -162,28 +170,29 @@ const fmt=(n,d=0)=>n.toLocaleString(undefined,{minimumFractionDigits:d,maximumFr
 const group=g=>GROUPS[g.platform]||g.platform||"No platform";
 const series=g=>g.series||"No series";
 
-function load(){
-  try{const s=localStorage.getItem(KEY);if(s)return JSON.parse(s)}catch(e){}
-  const base=SEED.map(g=>({...BLANK,...g,id:uid(),added:Date.now()}));
-  try{JSON.parse(localStorage.getItem(OLD)||"[]").forEach(o=>{
+const EDIT=location.hash==="#edit";
+window.addEventListener("hashchange",()=>location.reload());
+const VALID=STATUSES.map(s=>s[0]);
+const norm=g=>({...BLANK,id:g.id||uid(),title:String(g.title),platform:g.platform||"",series:g.series||"",hours:g.hours??"",actual:g.actual??"",bought:g.bought||"",started:g.started||"",completed:g.completed||"",status:VALID.includes(g.status)?g.status:"backlog",priority:[1,2,3].includes(+g.priority)?+g.priority:2,notes:g.notes||"",added:g.added||Date.now()});
+function saved(){try{const s=localStorage.getItem(KEY);if(s)return JSON.parse(s)}catch(e){}return null}
+async function published(){
+  const r=await fetch("games.json",{cache:"no-cache"});
+  if(!r.ok)throw 0;
+  const d=await r.json();
+  if(!Array.isArray(d))throw 0;
+  return d.map(norm);
+}
+function seedGames(){
+  const base=SEED.map(g=>norm(g));
+  if(EDIT)try{JSON.parse(localStorage.getItem(OLD)||"[]").forEach(o=>{
     const m=base.find(g=>g.title.toLowerCase()===String(o.title).toLowerCase());
-    if(!m)base.push({...BLANK,...o});else if(o.status&&o.status!=="backlog")m.status=o.status;
+    if(!m)base.push(norm(o));else if(o.status&&o.status!=="backlog")m.status=o.status;
   })}catch(e){}
   return base;
 }
-function save(){try{localStorage.setItem(KEY,JSON.stringify(games))}catch(e){alert("Couldn't save to this browser. Export a backup to keep your list.")}}
+function save(){if(!EDIT)return;try{localStorage.setItem(KEY,JSON.stringify(games))}catch(e){alert("Couldn't save to this browser. Export a backup to keep your list.")}}
 
-let games=load(),filter="all",editing=null;
-try{
-  if(!localStorage.getItem("game-backlog.dates1")){
-    SEED.forEach(s=>{
-      const g=(s.started||s.completed)&&games.find(x=>x.title===s.title);
-      if(g){if(!g.started&&s.started)g.started=s.started;if(!g.completed&&s.completed)g.completed=s.completed}
-    });
-    localStorage.setItem("game-backlog.dates1","1");
-  }
-}catch(e){}
-save();
+let games=[],filter="all",editing=null;
 
 function keepSelect(el,opts,all){
   const v=el.value||"all";
@@ -253,11 +262,11 @@ function render(){
         <h2>${esc(g.title)}</h2>
         <div class="meta">${[g.platform,g.series,hoursText(g),ageText(g),startText(g),doneText(g)].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join("")}${PRIO[g.priority]?`<span class="${g.priority==1?"hi":""}">${PRIO[g.priority]}</span>`:""}</div>
       </div>
-      <select data-id="${g.id}" aria-label="Status for ${esc(g.title)}">${STATUSES.map(([k,l])=>`<option value="${k}"${k===g.status?" selected":""}>${l}</option>`).join("")}</select>
-      <div class="acts">
+      ${EDIT?`<select data-id="${g.id}" aria-label="Status for ${esc(g.title)}">${STATUSES.map(([k,l])=>`<option value="${k}"${k===g.status?" selected":""}>${l}</option>`).join("")}</select>`:`<span class="stat">${STATUSES.find(s=>s[0]===g.status)[1]}</span>`}
+      ${EDIT?`<div class="acts">
         <button class="btn quiet small" data-act="edit" data-id="${g.id}">Edit</button>
         <button class="btn quiet small" data-act="del" data-id="${g.id}">Delete</button>
-      </div>
+      </div>`:""}
       ${g.notes?`<p class="notes">${esc(g.notes)}</p>`:""}
     </li>`).join("");
 }
@@ -307,9 +316,13 @@ $("list").onchange=e=>{
 $("q").oninput=render;$("sort").onchange=render;$("fPlat").onchange=render;$("fSeries").onchange=render;
 
 $("export").onclick=()=>{
+  const out=games.map(({id,added,...g})=>g);
   const a=document.createElement("a");
-  a.href=URL.createObjectURL(new Blob([JSON.stringify(games,null,2)],{type:"application/json"}));
-  a.download="game-backlog.json";a.click();URL.revokeObjectURL(a.href);
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,1)],{type:"application/json"}));
+  a.download="games.json";a.click();URL.revokeObjectURL(a.href);
+};
+$("reset").onclick=()=>{
+  if(confirm("Discard your changes in this browser and reload the published list?")){try{localStorage.removeItem(KEY)}catch(e){}location.reload()}
 };
 $("import").onclick=()=>$("file").click();
 $("file").onchange=async e=>{
@@ -318,11 +331,35 @@ $("file").onchange=async e=>{
     const data=JSON.parse(await file.text());
     if(!Array.isArray(data)||data.some(g=>!g||typeof g.title!=="string"))throw 0;
     if(!confirm(`Replace your current list with ${data.length} games from this file?`))return;
-    games=data.map(g=>({...BLANK,id:g.id||uid(),title:g.title,platform:g.platform||"",series:g.series||"",hours:g.hours??"",actual:g.actual??"",bought:g.bought||"",started:g.started||"",completed:g.completed||"",status:STATUSES.some(s=>s[0]===g.status)?g.status:"backlog",priority:[1,2,3].includes(+g.priority)?+g.priority:2,notes:g.notes||"",added:g.added||Date.now()}));
+    games=data.map(norm);
     save();render();
   }catch(err){alert("That file isn't a backlog backup. Choose a file made with Export backup.")}
 };
-render();
+async function init(){
+  document.body.classList.add(EDIT?"edit":"view");
+  if(EDIT){
+    $("banner").hidden=false;$("export").textContent="Download games.json";
+    games=saved();
+    if(games){
+      try{
+        if(!localStorage.getItem("game-backlog.dates1")){
+          SEED.forEach(s=>{
+            const g=(s.started||s.completed)&&games.find(x=>x.title===s.title);
+            if(g){if(!g.started&&s.started)g.started=s.started;if(!g.completed&&s.completed)g.completed=s.completed}
+          });
+          localStorage.setItem("game-backlog.dates1","1");save();
+        }
+      }catch(e){}
+    }else{
+      try{games=await published()}catch(e){games=seedGames()}
+    }
+  }else{
+    try{games=await published()}
+    catch(e){games=seedGames();$("notice").hidden=false;$("notice").textContent="Couldn't load the latest list, so this is a built-in copy that may be out of date."}
+  }
+  render();
+}
+init();
 </script>
 </body>
 </html>
