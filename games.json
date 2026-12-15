@@ -1,6 +1,5 @@
 [
  {
-  "title": "Ace Attorney Trilogy",
   "platform": "Switch",
   "series": "Ace Attorney",
   "hours": 66.5,
@@ -8,12 +7,12 @@
   "bought": "2025-04-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ace Attorney Trilogy",
+  "status": "backlog"
  },
  {
-  "title": "Ace Attorney Investigations Collection",
   "platform": "Switch",
   "series": "Ace Attorney",
   "hours": 54,
@@ -21,12 +20,12 @@
   "bought": "2025-06-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ace Attorney Investigations Collection",
+  "status": "backlog"
  },
  {
-  "title": "Advance Wars 1 + 2 Reboot Camp",
   "platform": "Switch",
   "series": "Advance Wars",
   "hours": 52.5,
@@ -34,12 +33,12 @@
   "bought": "2023-10-18",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Advance Wars 1 + 2 Reboot Camp",
+  "status": "backlog"
  },
  {
-  "title": "AI Nirvana Inititiative",
   "platform": "Switch",
   "series": "AI Somnium Files",
   "hours": 32,
@@ -47,25 +46,25 @@
   "bought": "2022-06-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "AI Nirvana Inititiative",
+  "status": "backlog"
  },
  {
-  "title": "Alan Wake Remastered",
   "platform": "PS4",
   "series": "Remedy Connected Universe",
   "hours": 14,
-  "actual": "",
+  "actual": 16,
   "bought": "2022-11-22",
-  "started": "",
-  "completed": "",
-  "status": "backlog",
+  "started": "2026-12-06",
+  "completed": "2026-12-14",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Alan Wake Remastered",
+  "status": "done"
  },
  {
-  "title": "Alan Wake 2 Deluxe Edition",
   "platform": "PS5",
   "series": "Remedy Connected Universe",
   "hours": 32,
@@ -73,12 +72,12 @@
   "bought": "2025-12-14",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Alan Wake 2 Deluxe Edition",
+  "status": "backlog"
  },
  {
-  "title": "Apollo Justice: Ace Attorney Trilogy",
   "platform": "Switch",
   "series": "Ace Attorney",
   "hours": 92.5,
@@ -86,12 +85,12 @@
   "bought": "2024-07-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Apollo Justice: Ace Attorney Trilogy",
+  "status": "backlog"
  },
  {
-  "title": "Armored Core VI: Fires of Rubicon",
   "platform": "PS5",
   "series": "Armored Core",
   "hours": 28,
@@ -99,12 +98,12 @@
   "bought": "2024-11-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Armored Core VI: Fires of Rubicon",
+  "status": "backlog"
  },
  {
-  "title": "Assassin's Creed Mirage",
   "platform": "PS5",
   "series": "Assassin's Creed",
   "hours": 22.5,
@@ -112,12 +111,12 @@
   "bought": "2025-05-06",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Assassin's Creed Mirage",
+  "status": "backlog"
  },
  {
-  "title": "Astral Chain",
   "platform": "Switch",
   "series": "",
   "hours": 28,
@@ -125,25 +124,25 @@
   "bought": "2020-01-17",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Astral Chain",
+  "status": "backlog"
  },
  {
-  "title": "Astro Bot",
-  "platform": "",
+  "platform": "PS5",
   "series": "",
   "hours": 15,
   "actual": "",
-  "bought": "",
+  "bought": "2026-12-14",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Astro Bot",
+  "status": "backlog"
  },
  {
-  "title": "Atelier Rorona DX",
   "platform": "Switch",
   "series": "Atelier",
   "hours": 32,
@@ -151,12 +150,12 @@
   "bought": "2023-04-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Atelier Rorona DX",
+  "status": "backlog"
  },
  {
-  "title": "Atelier Totori DX",
   "platform": "Switch",
   "series": "Atelier",
   "hours": 36,
@@ -164,12 +163,12 @@
   "bought": "2023-04-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Atelier Totori DX",
+  "status": "backlog"
  },
  {
-  "title": "Atelier Meruru DX",
   "platform": "Switch",
   "series": "Atelier",
   "hours": 36.5,
@@ -177,12 +176,12 @@
   "bought": "2023-04-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Atelier Meruru DX",
+  "status": "backlog"
  },
  {
-  "title": "A Plague Tale: Requiem",
   "platform": "PS5",
   "series": "Plague Tale",
   "hours": 19.5,
@@ -190,12 +189,12 @@
   "bought": "2023-08-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "A Plague Tale: Requiem",
+  "status": "backlog"
  },
  {
-  "title": "Avatar: Fronteirs of Pandora",
   "platform": "PS5",
   "series": "",
   "hours": 41.5,
@@ -203,12 +202,12 @@
   "bought": "2024-11-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Avatar: Fronteirs of Pandora",
+  "status": "backlog"
  },
  {
-  "title": "Batman: Arkham Collection",
   "platform": "PS4",
   "series": "Batman",
   "hours": 26.5,
@@ -216,12 +215,12 @@
   "bought": "2025-11-30",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Batman: Arkham Collection",
+  "status": "backlog"
  },
  {
-  "title": "Batamn: Arkham Origins",
   "platform": "PC",
   "series": "Batman",
   "hours": 22,
@@ -229,12 +228,12 @@
   "bought": "2025-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Batamn: Arkham Origins",
+  "status": "backlog"
  },
  {
-  "title": "Bastion",
   "platform": "PC",
   "series": "",
   "hours": 9,
@@ -242,12 +241,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Bastion",
+  "status": "backlog"
  },
  {
-  "title": "Balatro",
   "platform": "PC",
   "series": "",
   "hours": 45,
@@ -255,12 +254,12 @@
   "bought": "2025-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Balatro",
+  "status": "backlog"
  },
  {
-  "title": "Baldr Sky",
   "platform": "PC",
   "series": "Baldr Sky",
   "hours": 110,
@@ -268,12 +267,12 @@
   "bought": "2026-07-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Baldr Sky",
+  "status": "backlog"
  },
  {
-  "title": "Baldur's Gate 3",
   "platform": "PS5",
   "series": "Baldur's Gate",
   "hours": 112,
@@ -281,12 +280,12 @@
   "bought": "2023-11-05",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Baldur's Gate 3",
+  "status": "backlog"
  },
  {
-  "title": "Bayonetta & Vanquish 10th Anniversary",
   "platform": "PS4",
   "series": "",
   "hours": 17,
@@ -294,12 +293,12 @@
   "bought": "2023-07-14",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Bayonetta & Vanquish 10th Anniversary",
+  "status": "backlog"
  },
  {
-  "title": "Bayonetta 3",
   "platform": "Switch",
   "series": "Bayonetta",
   "hours": 18.5,
@@ -307,12 +306,12 @@
   "bought": "2022-11-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Bayonetta 3",
+  "status": "backlog"
  },
  {
-  "title": "Bayonetta Origins: Cerza and the Lost Demon",
   "platform": "Switch",
   "series": "Bayonetta",
   "hours": 18,
@@ -320,12 +319,12 @@
   "bought": "2025-02-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Bayonetta Origins: Cerza and the Lost Demon",
+  "status": "backlog"
  },
  {
-  "title": "Bloodborne",
   "platform": "PS4",
   "series": "",
   "hours": 44,
@@ -333,12 +332,12 @@
   "bought": "2023-02-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Bloodborne",
+  "status": "backlog"
  },
  {
-  "title": "Bug Fables",
   "platform": "Switch",
   "series": "",
   "hours": 36.5,
@@ -346,12 +345,12 @@
   "bought": "2022-03-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Bug Fables",
+  "status": "backlog"
  },
  {
-  "title": "BlazBlue Centralification",
   "platform": "PC",
   "series": "",
   "hours": "",
@@ -359,12 +358,12 @@
   "bought": "",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "BlazBlue Centralification",
+  "status": "backlog"
  },
  {
-  "title": "BlazBlue Cross Tag Battle",
   "platform": "PC",
   "series": "",
   "hours": 8.5,
@@ -372,12 +371,12 @@
   "bought": "",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "BlazBlue Cross Tag Battle",
+  "status": "backlog"
  },
  {
-  "title": "Castlevania: Belmont's Curse",
   "platform": "PS5",
   "series": "",
   "hours": 19.5,
@@ -385,12 +384,12 @@
   "bought": "2026-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Castlevania: Belmont's Curse",
+  "status": "backlog"
  },
  {
-  "title": "Celeste",
   "platform": "Switch",
   "series": "",
   "hours": 14.5,
@@ -398,12 +397,12 @@
   "bought": "2023-07-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Celeste",
+  "status": "backlog"
  },
  {
-  "title": "Chaos;Head Noah",
   "platform": "PC",
   "series": "Science;Adventure",
   "hours": 42,
@@ -411,12 +410,12 @@
   "bought": "2022-10-30",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Chaos;Head Noah",
+  "status": "backlog"
  },
  {
-  "title": "Clair Obscur: Expedition 33",
   "platform": "PS5",
   "series": "",
   "hours": 44.5,
@@ -424,12 +423,12 @@
   "bought": "2025-12-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Clair Obscur: Expedition 33",
+  "status": "backlog"
  },
  {
-  "title": "Control Ultimate Edition",
   "platform": "PS4",
   "series": "Remedy Connected Universe",
   "hours": 25.5,
@@ -437,12 +436,12 @@
   "bought": "2022-12-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Control Ultimate Edition",
+  "status": "backlog"
  },
  {
-  "title": "Crash Bandicoot 4: It's About Time",
   "platform": "PS5",
   "series": "Crash Bandicoot",
   "hours": 20.5,
@@ -450,12 +449,12 @@
   "bought": "2021-11-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Crash Bandicoot 4: It's About Time",
+  "status": "backlog"
  },
  {
-  "title": "Crash Bandicoot N-Sane Trilogy",
   "platform": "Switch",
   "series": "Crash Bandicoot",
   "hours": 23.5,
@@ -463,12 +462,12 @@
   "bought": "2018-12-28",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Crash Bandicoot N-Sane Trilogy",
+  "status": "backlog"
  },
  {
-  "title": "Crash Team Racing Nitro Refueled",
   "platform": "Switch",
   "series": "Crash Bandicoot",
   "hours": 12,
@@ -476,12 +475,12 @@
   "bought": "2019-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Crash Team Racing Nitro Refueled",
+  "status": "backlog"
  },
  {
-  "title": "Crisis Core: Final Fantasy VII Reunion",
   "platform": "PS5",
   "series": "Final Fantasy",
   "hours": 21,
@@ -489,12 +488,12 @@
   "bought": "2023-10-16",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Crisis Core: Final Fantasy VII Reunion",
+  "status": "backlog"
  },
  {
-  "title": "Cuphead",
   "platform": "Switch",
   "series": "",
   "hours": 16,
@@ -502,12 +501,12 @@
   "bought": "2020-01-28",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Cuphead",
+  "status": "backlog"
  },
  {
-  "title": "Cyberpunk 2077",
   "platform": "PS4",
   "series": "",
   "hours": 62.5,
@@ -515,12 +514,12 @@
   "bought": "2020-12-25",
   "started": "2025-11-25",
   "completed": "2026-01-10",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Cyberpunk 2077",
+  "status": "done"
  },
  {
-  "title": "Daganronpa 3",
   "platform": "Switch",
   "series": "Danganronpa",
   "hours": 52,
@@ -528,12 +527,12 @@
   "bought": "2021-12-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Daganronpa 3",
+  "status": "backlog"
  },
  {
-  "title": "Dangronpa S: Ultimate Summer Camp",
   "platform": "Switch",
   "series": "Danganronpa",
   "hours": 16.5,
@@ -541,12 +540,12 @@
   "bought": "2021-12-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dangronpa S: Ultimate Summer Camp",
+  "status": "backlog"
  },
  {
-  "title": "Dark Souls 2: Scholar of the First Sin",
   "platform": "PS4",
   "series": "Dark Souls",
   "hours": 61.5,
@@ -554,12 +553,12 @@
   "bought": "2023-04-08",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dark Souls 2: Scholar of the First Sin",
+  "status": "backlog"
  },
  {
-  "title": "Dark Souls 3: Fire Fables Edition",
   "platform": "PS4",
   "series": "Dark Souls",
   "hours": 53,
@@ -567,12 +566,12 @@
   "bought": "2021-11-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dark Souls 3: Fire Fables Edition",
+  "status": "backlog"
  },
  {
-  "title": "Dark Souls Remastered",
   "platform": "Switch",
   "series": "Dark Souls",
   "hours": 44,
@@ -580,12 +579,12 @@
   "bought": "2020-12-01",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dark Souls Remastered",
+  "status": "backlog"
  },
  {
-  "title": "Dead Cells",
   "platform": "PS5",
   "series": "",
   "hours": 31.5,
@@ -593,12 +592,12 @@
   "bought": "2025-10-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dead Cells",
+  "status": "backlog"
  },
  {
-  "title": "Death Stranding 2",
   "platform": "PS5",
   "series": "",
   "hours": 64,
@@ -606,12 +605,12 @@
   "bought": "2026-11-19",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Death Stranding 2",
+  "status": "backlog"
  },
  {
-  "title": "Dead Space (2023)",
   "platform": "PS5",
   "series": "Dead Space",
   "hours": 16,
@@ -619,12 +618,12 @@
   "bought": "2025-01-26",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dead Space (2023)",
+  "status": "backlog"
  },
  {
-  "title": "Demon's Souls",
   "platform": "PS5",
   "series": "Dark Souls",
   "hours": 32,
@@ -632,12 +631,12 @@
   "bought": "2021-11-19",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Demon's Souls",
+  "status": "backlog"
  },
  {
-  "title": "Devil May Cry 5: Special Edition",
   "platform": "PS5",
   "series": "Devil May Cry",
   "hours": 16.5,
@@ -645,12 +644,12 @@
   "bought": "2021-11-19",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Devil May Cry 5: Special Edition",
+  "status": "backlog"
  },
  {
-  "title": "Digimon Story Cyber Sleuth: Complete Edition",
   "platform": "Switch",
   "series": "Digimon",
   "hours": 118,
@@ -658,12 +657,12 @@
   "bought": "2023-07-14",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Digimon Story Cyber Sleuth: Complete Edition",
+  "status": "backlog"
  },
  {
-  "title": "Digimon Survive",
   "platform": "PS4",
   "series": "Digimon",
   "hours": 39.5,
@@ -671,12 +670,12 @@
   "bought": "2023-08-31",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Digimon Survive",
+  "status": "backlog"
  },
  {
-  "title": "Disney Epic Mickey: Rebrushed",
   "platform": "PS5",
   "series": "Epic Mickey",
   "hours": 14.5,
@@ -684,12 +683,12 @@
   "bought": "2026-06-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Disney Epic Mickey: Rebrushed",
+  "status": "backlog"
  },
  {
-  "title": "Divinity: Original Sin - Enhanced Edition",
   "platform": "PC",
   "series": "Divinity",
   "hours": 83.5,
@@ -697,12 +696,12 @@
   "bought": "2025-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Divinity: Original Sin - Enhanced Edition",
+  "status": "backlog"
  },
  {
-  "title": "Donkey Kong Bananza",
   "platform": "Switch",
   "series": "Donkey Kong",
   "hours": 23,
@@ -710,12 +709,12 @@
   "bought": "2025-07-17",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Donkey Kong Bananza",
+  "status": "backlog"
  },
  {
-  "title": "Doom",
   "platform": "Switch",
   "series": "Doom",
   "hours": 7.5,
@@ -723,12 +722,12 @@
   "bought": "2020-02-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Doom",
+  "status": "backlog"
  },
  {
-  "title": "Doom 2",
   "platform": "Switch",
   "series": "Doom",
   "hours": 10,
@@ -736,12 +735,12 @@
   "bought": "2020-02-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Doom 2",
+  "status": "backlog"
  },
  {
-  "title": "Doom 3",
   "platform": "Switch",
   "series": "Doom",
   "hours": 13,
@@ -749,12 +748,12 @@
   "bought": "2020-02-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Doom 3",
+  "status": "backlog"
  },
  {
-  "title": "Doom 64",
   "platform": "Switch",
   "series": "Doom",
   "hours": 9,
@@ -762,12 +761,12 @@
   "bought": "2020-03-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Doom 64",
+  "status": "backlog"
  },
  {
-  "title": "Doom Eternal",
   "platform": "PS4",
   "series": "Doom",
   "hours": 20,
@@ -775,12 +774,12 @@
   "bought": "2022-11-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Doom Eternal",
+  "status": "backlog"
  },
  {
-  "title": "Dragon Age: The Veilguard",
   "platform": "PS5",
   "series": "Dragon Age",
   "hours": 62,
@@ -788,12 +787,12 @@
   "bought": "2025-05-06",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dragon Age: The Veilguard",
+  "status": "backlog"
  },
  {
-  "title": "Dragon Quest Monsters: The Dark Prince",
   "platform": "Switch",
   "series": "Dragon Quest",
   "hours": 57.5,
@@ -801,12 +800,12 @@
   "bought": "2024-06-13",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dragon Quest Monsters: The Dark Prince",
+  "status": "backlog"
  },
  {
-  "title": "Dragon Quest III HD-2D Remake",
   "platform": "PS5",
   "series": "Dragon Quest",
   "hours": 44,
@@ -814,12 +813,12 @@
   "bought": "2026-03-31",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dragon Quest III HD-2D Remake",
+  "status": "backlog"
  },
  {
-  "title": "Dragon Quest VII",
   "platform": "3DS",
   "series": "Dragon Quest",
   "hours": 94,
@@ -827,12 +826,12 @@
   "bought": "2023-04-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dragon Quest VII",
+  "status": "backlog"
  },
  {
-  "title": "Dragont Quest XI",
   "platform": "Switch",
   "series": "Dragon Quest",
   "hours": 89.5,
@@ -840,12 +839,12 @@
   "bought": "2021-08-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dragont Quest XI",
+  "status": "backlog"
  },
  {
-  "title": "Dragon Quest Monsters: Terry's Wonderland 3D",
   "platform": "3DS",
   "series": "Dragon Quest",
   "hours": 73,
@@ -853,12 +852,12 @@
   "bought": "2025-04-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "status": "backlog"
  },
  {
-  "title": "Dragon Quest Monsters 2",
   "platform": "3DS",
   "series": "Dragon Quest",
   "hours": 54.5,
@@ -866,12 +865,12 @@
   "bought": "2025-04-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dragon Quest Monsters 2",
+  "status": "backlog"
  },
  {
-  "title": "Dragon Quest Monsters: Joker 3",
   "platform": "3DS",
   "series": "Dragon Quest",
   "hours": 52,
@@ -879,12 +878,12 @@
   "bought": "2025-04-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Dragon Quest Monsters: Joker 3",
+  "status": "backlog"
  },
  {
-  "title": "Eastward",
   "platform": "Switch",
   "series": "",
   "hours": 25,
@@ -892,12 +891,12 @@
   "bought": "2023-10-16",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Eastward",
+  "status": "backlog"
  },
  {
-  "title": "Elden Ring",
   "platform": "PS5",
   "series": "",
   "hours": 100,
@@ -905,12 +904,12 @@
   "bought": "2022-11-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Elden Ring",
+  "status": "backlog"
  },
  {
-  "title": "Fable Anniversary",
   "platform": "Xbox 360",
   "series": "Fable",
   "hours": 20.5,
@@ -918,12 +917,12 @@
   "bought": "2023-09-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fable Anniversary",
+  "status": "backlog"
  },
  {
-  "title": "Fallout 4",
   "platform": "PS4",
   "series": "Fallout",
   "hours": 82,
@@ -931,12 +930,12 @@
   "bought": "2018-09-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fallout 4",
+  "status": "backlog"
  },
  {
-  "title": "Fallout New Vegas",
   "platform": "PC",
   "series": "Fallout",
   "hours": 59,
@@ -944,12 +943,12 @@
   "bought": "2018-06-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fallout New Vegas",
+  "status": "backlog"
  },
  {
-  "title": "Fate/Stay Night",
   "platform": "Switch",
   "series": "Fate",
   "hours": 76,
@@ -957,12 +956,12 @@
   "bought": "2024-11-25",
   "started": "2025-05-26",
   "completed": "2025-07-22",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fate/Stay Night",
+  "status": "done"
  },
  {
-  "title": "Fate/Hollow Axtaria",
   "platform": "Switch",
   "series": "Fate",
   "hours": 53.5,
@@ -970,12 +969,12 @@
   "bought": "2025-08-07",
   "started": "2025-11-08",
   "completed": "2025-12-11",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fate/Hollow Axtaria",
+  "status": "done"
  },
  {
-  "title": "Fate/Extella Link",
   "platform": "PS4",
   "series": "Fate",
   "hours": 19.5,
@@ -983,12 +982,12 @@
   "bought": "2026-03-05",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fate/Extella Link",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy Tactics: The Ivalice Chronicles",
   "platform": "PS5",
   "series": "Final Fantasy",
   "hours": 46,
@@ -996,12 +995,12 @@
   "bought": "2026-03-30",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy Tactics: The Ivalice Chronicles",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy I-IV Pixel Remaster",
   "platform": "Switch",
   "series": "Final Fantasy",
   "hours": 99,
@@ -1009,12 +1008,12 @@
   "bought": "2023-06-12",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy I-IV Pixel Remaster",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy XIII",
   "platform": "Xbox 360",
   "series": "Final Fantasy",
   "hours": 61.5,
@@ -1022,12 +1021,12 @@
   "bought": "2023-03-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy XIII",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy XIII-2",
   "platform": "Xbox 360",
   "series": "Final Fantasy",
   "hours": 42,
@@ -1035,12 +1034,12 @@
   "bought": "2023-03-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy XIII-2",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy XIII: Lightning Returns",
   "platform": "Xbox 360",
   "series": "Final Fantasy",
   "hours": 47.5,
@@ -1048,12 +1047,12 @@
   "bought": "2023-03-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy XIII: Lightning Returns",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy VII",
   "platform": "Switch",
   "series": "Final Fantasy",
   "hours": 49.5,
@@ -1061,12 +1060,12 @@
   "bought": "2020-03-17",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy VII",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy VII Remake Integrade",
   "platform": "PS4",
   "series": "Final Fantasy",
   "hours": 48.5,
@@ -1074,12 +1073,12 @@
   "bought": "2022-07-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy VII Remake Integrade",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy VII Rebirth",
   "platform": "PS5",
   "series": "Final Fantasy",
   "hours": 91.5,
@@ -1087,12 +1086,12 @@
   "bought": "2024-12-14",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy VII Rebirth",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy VIII",
   "platform": "Switch",
   "series": "Final Fantasy",
   "hours": 53.5,
@@ -1100,12 +1099,12 @@
   "bought": "2021-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy VIII",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy IX",
   "platform": "PC",
   "series": "Final Fantasy",
   "hours": 52.5,
@@ -1113,12 +1112,12 @@
   "bought": "2026-07-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy IX",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy X/X-2 HD",
   "platform": "Switch",
   "series": "Final Fantasy",
   "hours": 76,
@@ -1126,12 +1125,12 @@
   "bought": "2019-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy X/X-2 HD",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy XII: The Zodiac Age",
   "platform": "Switch",
   "series": "Final Fantasy",
   "hours": 62,
@@ -1139,12 +1138,12 @@
   "bought": "2023-06-12",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy XII: The Zodiac Age",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy XV",
   "platform": "PS4",
   "series": "Final Fantasy",
   "hours": 56,
@@ -1152,12 +1151,12 @@
   "bought": "2023-06-12",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy XV",
+  "status": "backlog"
  },
  {
-  "title": "Final Fantasy XVI",
   "platform": "PS5",
   "series": "Final Fantasy",
   "hours": 57.5,
@@ -1165,12 +1164,12 @@
   "bought": "2023-10-05",
   "started": "2023-10-28",
   "completed": "2023-11-26",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Final Fantasy XVI",
+  "status": "done"
  },
  {
-  "title": "Fire Emblem Echoes: Shadows of Valentia",
   "platform": "3DS",
   "series": "Fire Emblem",
   "hours": 47,
@@ -1178,12 +1177,12 @@
   "bought": "2022-06-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fire Emblem Echoes: Shadows of Valentia",
+  "status": "backlog"
  },
  {
-  "title": "Fire Emblem Engage",
   "platform": "Switch",
   "series": "Fire Emblem",
   "hours": 65,
@@ -1191,12 +1190,12 @@
   "bought": "2023-01-20",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fire Emblem Engage",
+  "status": "backlog"
  },
  {
-  "title": "Fire Emblem Three Hopes",
   "platform": "Switch",
   "series": "Fire Emblem",
   "hours": 56.5,
@@ -1204,12 +1203,12 @@
   "bought": "2022-11-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fire Emblem Three Hopes",
+  "status": "backlog"
  },
  {
-  "title": "Fire Emblem: Shadow Dragon",
   "platform": "DS",
   "series": "Fire Emblem",
   "hours": 25,
@@ -1217,12 +1216,12 @@
   "bought": "2022-09-19",
   "started": "2026-08-02",
   "completed": "2026-08-29",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fire Emblem: Shadow Dragon",
+  "status": "done"
  },
  {
-  "title": "Fire Emblem: New Mystery of the Emblem",
   "platform": "DS",
   "series": "Fire Emblem",
   "hours": 24.5,
@@ -1230,12 +1229,12 @@
   "bought": "2025-04-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fire Emblem: New Mystery of the Emblem",
+  "status": "backlog"
  },
  {
-  "title": "Fire Emblem Fortune's Weave",
   "platform": "Switch",
   "series": "Fire Emblem",
   "hours": 126,
@@ -1243,12 +1242,12 @@
   "bought": "2026-09-17",
   "started": "2026-09-17",
   "completed": "2026-12-06",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Fire Emblem Fortune's Weave",
+  "status": "done"
  },
  {
-  "title": "Firewatch",
   "platform": "PC",
   "series": "",
   "hours": 4.5,
@@ -1256,12 +1255,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Firewatch",
+  "status": "backlog"
  },
  {
-  "title": "Gears of War: Reloaded",
   "platform": "PS5",
   "series": "Gears of War",
   "hours": 9,
@@ -1269,12 +1268,12 @@
   "bought": "2025-12-30",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Gears of War: Reloaded",
+  "status": "backlog"
  },
  {
-  "title": "Ghost Trick: Phantom Detective",
   "platform": "Switch",
   "series": "",
   "hours": 12.5,
@@ -1282,12 +1281,12 @@
   "bought": "2025-04-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ghost Trick: Phantom Detective",
+  "status": "backlog"
  },
  {
-  "title": "Ghost of Tsushima Director's Cut",
   "platform": "PS5",
   "series": "",
   "hours": 45.5,
@@ -1295,12 +1294,12 @@
   "bought": "2022-11-22",
   "started": "2023-03-19",
   "completed": "2023-04-23",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ghost of Tsushima Director's Cut",
+  "status": "done"
  },
  {
-  "title": "Grisaia Trilogy",
   "platform": "Switch",
   "series": "Grisaia",
   "hours": 84.5,
@@ -1308,12 +1307,12 @@
   "bought": "2025-04-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Grisaia Trilogy",
+  "status": "backlog"
  },
  {
-  "title": "Grisaia Phantom Trigger 5.5 to 8",
   "platform": "Switch",
   "series": "Grisaia",
   "hours": 24.5,
@@ -1321,12 +1320,12 @@
   "bought": "2025-04-12",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Grisaia Phantom Trigger 5.5 to 8",
+  "status": "backlog"
  },
  {
-  "title": "God of War Saga",
   "platform": "PS3",
   "series": "God of War",
   "hours": 37.5,
@@ -1334,12 +1333,12 @@
   "bought": "2026-04-20",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "God of War Saga",
+  "status": "backlog"
  },
  {
-  "title": "God of War: Ragnarok",
   "platform": "PS5",
   "series": "God of War",
   "hours": 40.5,
@@ -1347,12 +1346,12 @@
   "bought": "2025-09-30",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "God of War: Ragnarok",
+  "status": "backlog"
  },
  {
-  "title": "Hades II",
   "platform": "PC",
   "series": "",
   "hours": 36.5,
@@ -1360,12 +1359,12 @@
   "bought": "2025-09-25",
   "started": "2025-09-25",
   "completed": "2025-10-31",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Hades II",
+  "status": "done"
  },
  {
-  "title": "Half-Life",
   "platform": "PC",
   "series": "Half-Life",
   "hours": 14,
@@ -1373,12 +1372,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Half-Life",
+  "status": "backlog"
  },
  {
-  "title": "Half-Life 2",
   "platform": "PC",
   "series": "Half-Life",
   "hours": 15.5,
@@ -1386,12 +1385,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Half-Life 2",
+  "status": "backlog"
  },
  {
-  "title": "Half-Life 2: Episode One",
   "platform": "PC",
   "series": "Half-Life",
   "hours": 4,
@@ -1399,12 +1398,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Half-Life 2: Episode One",
+  "status": "backlog"
  },
  {
-  "title": "Half-Life 2: Episode Two",
   "platform": "PC",
   "series": "Half-Life",
   "hours": 6,
@@ -1412,12 +1411,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Half-Life 2: Episode Two",
+  "status": "backlog"
  },
  {
-  "title": "Half-Life Blue Shift",
   "platform": "PC",
   "series": "Half-Life",
   "hours": 3.5,
@@ -1425,12 +1424,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Half-Life Blue Shift",
+  "status": "backlog"
  },
  {
-  "title": "Half-Life Opposing Force",
   "platform": "PC",
   "series": "Half-Life",
   "hours": 6,
@@ -1438,12 +1437,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Half-Life Opposing Force",
+  "status": "backlog"
  },
  {
-  "title": "Harmonia",
   "platform": "Switch",
   "series": "Key",
   "hours": 5.5,
@@ -1451,12 +1450,12 @@
   "bought": "2025-04-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Harmonia",
+  "status": "backlog"
  },
  {
-  "title": "Hogwarts Legacy",
   "platform": "PS5",
   "series": "",
   "hours": 45.5,
@@ -1464,12 +1463,12 @@
   "bought": "2026-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Hogwarts Legacy",
+  "status": "backlog"
  },
  {
-  "title": "Higurashi Rei",
   "platform": "PC",
   "series": "Higurashi",
   "hours": 4.5,
@@ -1477,12 +1476,12 @@
   "bought": "2022-10-30",
   "started": "2022-12-27",
   "completed": "2023-01-02",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Higurashi Rei",
+  "status": "done"
  },
  {
-  "title": "Immortal Fenyx Rising",
   "platform": "PS4",
   "series": "",
   "hours": 41,
@@ -1490,12 +1489,12 @@
   "bought": "2021-05-13",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Immortal Fenyx Rising",
+  "status": "backlog"
  },
  {
-  "title": "Infamous Collection",
   "platform": "PS3",
   "series": "Infamous",
   "hours": 27,
@@ -1503,12 +1502,12 @@
   "bought": "2026-04-20",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Infamous Collection",
+  "status": "backlog"
  },
  {
-  "title": "Judgement",
   "platform": "PS5",
   "series": "Yakuza",
   "hours": 46,
@@ -1516,12 +1515,12 @@
   "bought": "2021-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Judgement",
+  "status": "backlog"
  },
  {
-  "title": "Kanon",
   "platform": "Switch",
   "series": "Key",
   "hours": 26,
@@ -1529,12 +1528,12 @@
   "bought": "2025-04-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Kanon",
+  "status": "backlog"
  },
  {
-  "title": "Kingdom Hearts: All-In-One Package",
   "platform": "PS4",
   "series": "Kingdom Hearts",
   "hours": 146,
@@ -1542,12 +1541,12 @@
   "bought": "2021-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Kingdom Hearts: All-In-One Package",
+  "status": "backlog"
  },
  {
-  "title": "Kingdom Hearts: Melody of Memory",
   "platform": "PS4",
   "series": "Kingdom Hearts",
   "hours": 16.5,
@@ -1555,12 +1554,12 @@
   "bought": "2023-04-08",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Kingdom Hearts: Melody of Memory",
+  "status": "backlog"
  },
  {
-  "title": "Kirby Air Riders",
   "platform": "Switch",
   "series": "Kirby",
   "hours": 14.5,
@@ -1568,12 +1567,12 @@
   "bought": "2026-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Kirby Air Riders",
+  "status": "backlog"
  },
  {
-  "title": "Kirby Return to Dreamland Deluxe",
   "platform": "Switch",
   "series": "Kirby",
   "hours": 11,
@@ -1581,12 +1580,12 @@
   "bought": "2023-10-14",
   "started": "2025-05-15",
   "completed": "2025-05-25",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Kirby Return to Dreamland Deluxe",
+  "status": "done"
  },
  {
-  "title": "Last of Us Remastered",
   "platform": "PS4",
   "series": "Last of Us",
   "hours": 18,
@@ -1594,12 +1593,12 @@
   "bought": "2020-06-22",
   "started": "",
   "completed": "",
-  "status": "dropped",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Last of Us Remastered",
+  "status": "dropped"
  },
  {
-  "title": "LEGO Star Wars: The Skywalker Saga",
   "platform": "PS5",
   "series": "LEGO",
   "hours": 34.5,
@@ -1607,25 +1606,25 @@
   "bought": "",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LEGO Star Wars: The Skywalker Saga",
+  "status": "backlog"
  },
  {
-  "title": "LEGO Horizon Adventures",
   "platform": "PS5",
   "series": "LEGO",
   "hours": 11,
   "actual": "",
-  "bought": "",
+  "bought": "2026-12-14",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LEGO Horizon Adventures",
+  "status": "backlog"
  },
  {
-  "title": "Lies of P",
   "platform": "PS5",
   "series": "",
   "hours": 36,
@@ -1633,12 +1632,12 @@
   "bought": "2025-06-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Lies of P",
+  "status": "backlog"
  },
  {
-  "title": "Like a Dragon: Gaiden",
   "platform": "PS5",
   "series": "Yakuza",
   "hours": 21.5,
@@ -1646,12 +1645,12 @@
   "bought": "2025-04-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Like a Dragon: Gaiden",
+  "status": "backlog"
  },
  {
-  "title": "Like a Dragon: Infinite Wealth",
   "platform": "PS5",
   "series": "Yakuza",
   "hours": 83,
@@ -1659,12 +1658,12 @@
   "bought": "2024-08-06",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Like a Dragon: Infinite Wealth",
+  "status": "backlog"
  },
  {
-  "title": "Like a Dragon: Pirate Yakuza in Hawaii",
   "platform": "PS5",
   "series": "Yakuza",
   "hours": 32.5,
@@ -1672,12 +1671,12 @@
   "bought": "2025-10-12",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+  "status": "backlog"
  },
  {
-  "title": "Like a Dragon: Ishin!",
   "platform": "PS5",
   "series": "Yakuza",
   "hours": 45,
@@ -1685,12 +1684,12 @@
   "bought": "2024-01-14",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Like a Dragon: Ishin!",
+  "status": "backlog"
  },
  {
-  "title": "Little Busters",
   "platform": "Switch",
   "series": "Key",
   "hours": 74,
@@ -1698,12 +1697,12 @@
   "bought": "2021-12-27",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Little Busters",
+  "status": "backlog"
  },
  {
-  "title": "Live a Live",
   "platform": "Switch",
   "series": "",
   "hours": 26.5,
@@ -1711,12 +1710,12 @@
   "bought": "2023-02-14",
   "started": "2023-06-14",
   "completed": "2023-06-26",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Live a Live",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails from Zero",
   "platform": "Switch",
   "series": "Legend of Heroes",
   "hours": 62.5,
@@ -1724,12 +1723,12 @@
   "bought": "2022-09-27",
   "started": "2023-01-27",
   "completed": "2023-03-18",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails from Zero",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails in the Sky",
   "platform": "PC",
   "series": "Legend of Heroes",
   "hours": 51,
@@ -1737,12 +1736,12 @@
   "bought": "2021-08-21",
   "started": "2022-11-05",
   "completed": "2022-11-19",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails in the Sky",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails in the Sky SC",
   "platform": "PC",
   "series": "Legend of Heroes",
   "hours": 70.5,
@@ -1750,12 +1749,12 @@
   "bought": "2021-08-21",
   "started": "2022-11-19",
   "completed": "2022-12-23",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails in the Sky SC",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails in the Sky the 3rd",
   "platform": "PC",
   "series": "Legend of Heroes",
   "hours": 48,
@@ -1763,12 +1762,12 @@
   "bought": "2021-08-21",
   "started": "2022-12-28",
   "completed": "2023-01-27",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails in the Sky the 3rd",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails of Cold Steel",
   "platform": "PS4",
   "series": "Legend of Heroes",
   "hours": 79,
@@ -1776,12 +1775,12 @@
   "bought": "2023-01-09",
   "started": "2023-12-28",
   "completed": "2024-01-14",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails of Cold Steel",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails of Cold Steel II",
   "platform": "PS4",
   "series": "Legend of Heroes",
   "hours": 72,
@@ -1789,12 +1788,12 @@
   "bought": "2023-07-28",
   "started": "2024-01-14",
   "completed": "2024-02-12",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails of Cold Steel II",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails of Cold Steel III",
   "platform": "PS5",
   "series": "Legend of Heroes",
   "hours": 97.5,
@@ -1802,12 +1801,12 @@
   "bought": "2024-02-15",
   "started": "2024-02-15",
   "completed": "2024-04-14",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails of Cold Steel III",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails of Cold Steel IV",
   "platform": "PS5",
   "series": "Legend of Heroes",
   "hours": 103,
@@ -1815,12 +1814,12 @@
   "bought": "2024-02-15",
   "started": "2024-04-14",
   "completed": "2024-06-21",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails of Cold Steel IV",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails to Azure",
   "platform": "Switch",
   "series": "Legend of Heroes",
   "hours": 70,
@@ -1828,12 +1827,12 @@
   "bought": "2023-04-14",
   "started": "2023-06-26",
   "completed": "2023-09-18",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails to Azure",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails into Reverie",
   "platform": "PS5",
   "series": "Legend of Heroes",
   "hours": 82.5,
@@ -1841,12 +1840,12 @@
   "bought": "2023-07-13",
   "started": "2024-06-26",
   "completed": "2024-09-01",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails into Reverie",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails through Daybreak",
   "platform": "PS5",
   "series": "Legend of Heroes",
   "hours": 91.5,
@@ -1854,12 +1853,12 @@
   "bought": "2024-07-05",
   "started": "2024-09-08",
   "completed": "2024-10-23",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails through Daybreak",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails through Daybreak II",
   "platform": "PS5",
   "series": "Legend of Heroes",
   "hours": 67.5,
@@ -1867,12 +1866,12 @@
   "bought": "2025-02-14",
   "started": "2025-02-15",
   "completed": "2025-04-19",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails through Daybreak II",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails Beyond the Horizon",
   "platform": "PS5",
   "series": "Legend of Heroes",
   "hours": 79,
@@ -1880,12 +1879,12 @@
   "bought": "2026-01-17",
   "started": "2025-01-17",
   "completed": "2026-03-17",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails Beyond the Horizon",
+  "status": "done"
  },
  {
-  "title": "LOH: Trails in the Sky 1st Chapter",
   "platform": "PS5",
   "series": "Legend of Heroes",
   "hours": 45.5,
@@ -1893,12 +1892,12 @@
   "bought": "2025-09-19",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails in the Sky 1st Chapter",
+  "status": "backlog"
  },
  {
-  "title": "LOH: Trails in the Sky 2nd Chapter",
   "platform": "PS5",
   "series": "Legend of Heroes",
   "hours": 75.5,
@@ -1906,12 +1905,12 @@
   "bought": "2026-09-17",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LOH: Trails in the Sky 2nd Chapter",
+  "status": "backlog"
  },
  {
-  "title": "Lost Judgment",
   "platform": "PS5",
   "series": "Yakuza",
   "hours": 53,
@@ -1919,12 +1918,12 @@
   "bought": "2022-11-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Lost Judgment",
+  "status": "backlog"
  },
  {
-  "title": "LoZ: Echoes of Wisdom",
   "platform": "Switch",
   "series": "Zelda",
   "hours": 26.5,
@@ -1932,12 +1931,12 @@
   "bought": "2025-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LoZ: Echoes of Wisdom",
+  "status": "backlog"
  },
  {
-  "title": "LoZ: Skyward Sword",
   "platform": "Switch",
   "series": "Zelda",
   "hours": 38.5,
@@ -1945,12 +1944,12 @@
   "bought": "2022-04-12",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LoZ: Skyward Sword",
+  "status": "backlog"
  },
  {
-  "title": "LoZ: Link's Awakening",
   "platform": "Switch",
   "series": "Zelda",
   "hours": 16.5,
@@ -1958,12 +1957,12 @@
   "bought": "2023-02-12",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LoZ: Link's Awakening",
+  "status": "backlog"
  },
  {
-  "title": "LoZ: Tears of the Kingdom",
   "platform": "Switch",
   "series": "Zelda",
   "hours": 116,
@@ -1971,12 +1970,12 @@
   "bought": "2023-05-12",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "LoZ: Tears of the Kingdom",
+  "status": "backlog"
  },
  {
-  "title": "Lunar Remastered Collection",
   "platform": "PS5",
   "series": "Lunar",
   "hours": 24.5,
@@ -1984,12 +1983,12 @@
   "bought": "2025-06-01",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Lunar Remastered Collection",
+  "status": "backlog"
  },
  {
-  "title": "Mario & Luigi: Brothership",
   "platform": "Switch",
   "series": "Mario & Luigi",
   "hours": 49.5,
@@ -1997,12 +1996,12 @@
   "bought": "2026-04-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Mario & Luigi: Brothership",
+  "status": "backlog"
  },
  {
-  "title": "Mario + Rabbids Sparks of Hope",
   "platform": "Switch",
   "series": "Super Mario",
   "hours": 33,
@@ -2010,12 +2009,12 @@
   "bought": "2022-10-20",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Mario + Rabbids Sparks of Hope",
+  "status": "backlog"
  },
  {
-  "title": "Marvel's Guardian of the Galaxy",
   "platform": "PS5",
   "series": "",
   "hours": 20,
@@ -2023,12 +2022,12 @@
   "bought": "2022-11-08",
   "started": "2023-06-05",
   "completed": "2023-06-13",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Marvel's Guardian of the Galaxy",
+  "status": "done"
  },
  {
-  "title": "Master Detective Archives: Rain Code",
   "platform": "PS5",
   "series": "",
   "hours": 38,
@@ -2036,12 +2035,12 @@
   "bought": "2025-03-16",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Master Detective Archives: Rain Code",
+  "status": "backlog"
  },
  {
-  "title": "Mega Man Battle Network Legacy Collection Vol 1",
   "platform": "PS4",
   "series": "Mega Man",
   "hours": 68,
@@ -2049,12 +2048,12 @@
   "bought": "2026-01-13",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Mega Man Battle Network Legacy Collection Vol 1",
+  "status": "backlog"
  },
  {
-  "title": "Mega Man Battle Network Legacy Collection Vol 2",
   "platform": "PS4",
   "series": "Mega Man",
   "hours": 63.5,
@@ -2062,12 +2061,12 @@
   "bought": "2026-01-13",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Mega Man Battle Network Legacy Collection Vol 2",
+  "status": "backlog"
  },
  {
-  "title": "Mega Man 11",
   "platform": "PS4",
   "series": "Mega Man",
   "hours": 6.5,
@@ -2075,12 +2074,12 @@
   "bought": "2025-05-05",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Mega Man 11",
+  "status": "backlog"
  },
  {
-  "title": "Melty Blood Actress Again Current Code",
   "platform": "PC",
   "series": "Melty Blood",
   "hours": 9.5,
@@ -2088,12 +2087,12 @@
   "bought": "2025-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Melty Blood Actress Again Current Code",
+  "status": "backlog"
  },
  {
-  "title": "Melty Blood: Type Lumina",
   "platform": "PC",
   "series": "Melty Blood",
   "hours": 12,
@@ -2101,12 +2100,12 @@
   "bought": "2026-07-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Melty Blood: Type Lumina",
+  "status": "backlog"
  },
  {
-  "title": "Metal Gear Solid: Master Collection Vol. 1",
   "platform": "PS5",
   "series": "Metal Gear",
   "hours": 49.5,
@@ -2114,12 +2113,12 @@
   "bought": "2024-10-08",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Metal Gear Solid: Master Collection Vol. 1",
+  "status": "backlog"
  },
  {
-  "title": "Metaphor: ReFantazio",
   "platform": "PS5",
   "series": "",
   "hours": 87,
@@ -2127,12 +2126,12 @@
   "bought": "2025-06-17",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Metaphor: ReFantazio",
+  "status": "backlog"
  },
  {
-  "title": "Metroid Dread",
   "platform": "Switch",
   "series": "Metroid",
   "hours": 11.5,
@@ -2140,12 +2139,12 @@
   "bought": "2021-10-13",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Metroid Dread",
+  "status": "backlog"
  },
  {
-  "title": "Metroid Prime Remastered",
   "platform": "Switch",
   "series": "Metroid",
   "hours": 16,
@@ -2153,12 +2152,12 @@
   "bought": "2023-03-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Metroid Prime Remastered",
+  "status": "backlog"
  },
  {
-  "title": "Monster Hunter Rise",
   "platform": "Switch",
   "series": "Monster Hunter",
   "hours": 79,
@@ -2166,12 +2165,12 @@
   "bought": "2021-11-19",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Monster Hunter Rise",
+  "status": "backlog"
  },
  {
-  "title": "Monster Hunter Wold Iceborne",
   "platform": "PS4",
   "series": "Monster Hunter",
   "hours": 230,
@@ -2179,12 +2178,12 @@
   "bought": "2021-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Monster Hunter Wold Iceborne",
+  "status": "backlog"
  },
  {
-  "title": "Muv Luv",
   "platform": "PC",
   "series": "Muv Luv",
   "hours": 33.5,
@@ -2192,12 +2191,12 @@
   "bought": "2021-11-01",
   "started": "2023-08-27",
   "completed": "2023-09-25",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Muv Luv",
+  "status": "done"
  },
  {
-  "title": "Muv Luv Alternative",
   "platform": "PC",
   "series": "Muv Luv",
   "hours": 52,
@@ -2205,12 +2204,12 @@
   "bought": "2023-03-11",
   "started": "2023-09-25",
   "completed": "2023-10-13",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Muv Luv Alternative",
+  "status": "done"
  },
  {
-  "title": "Muv Luv Photonmelodies",
   "platform": "PC",
   "series": "Muv Luv",
   "hours": 34,
@@ -2218,12 +2217,12 @@
   "bought": "2023-03-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Muv Luv Photonmelodies",
+  "status": "backlog"
  },
  {
-  "title": "Muv Luv Photonflowers*",
   "platform": "PC",
   "series": "Muv Luv",
   "hours": 7.5,
@@ -2231,12 +2230,12 @@
   "bought": "2023-03-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Muv Luv Photonflowers*",
+  "status": "backlog"
  },
  {
-  "title": "Need for Speed Heat",
   "platform": "PS4",
   "series": "Need for Speed",
   "hours": 25,
@@ -2244,12 +2243,12 @@
   "bought": "2022-11-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Need for Speed Heat",
+  "status": "backlog"
  },
  {
-  "title": "Nier Replicant",
   "platform": "PS4",
   "series": "Nier/Drakengard",
   "hours": 40.5,
@@ -2257,12 +2256,12 @@
   "bought": "2022-11-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Nier Replicant",
+  "status": "backlog"
  },
  {
-  "title": "Ni No Kuni II",
   "platform": "Switch",
   "series": "Ni No Kuni",
   "hours": 56,
@@ -2270,12 +2269,12 @@
   "bought": "2021-12-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ni No Kuni II",
+  "status": "backlog"
  },
  {
-  "title": "Nioh Collection",
   "platform": "PS5",
   "series": "Nioh",
   "hours": 160,
@@ -2283,12 +2282,12 @@
   "bought": "2023-06-26",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Nioh Collection",
+  "status": "backlog"
  },
  {
-  "title": "No More Heroes",
   "platform": "Switch",
   "series": "No More Heroes",
   "hours": 13.5,
@@ -2296,12 +2295,12 @@
   "bought": "2021-06-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "No More Heroes",
+  "status": "backlog"
  },
  {
-  "title": "No More Heroes 2",
   "platform": "Switch",
   "series": "No More Heroes",
   "hours": 10.5,
@@ -2309,12 +2308,12 @@
   "bought": "2021-06-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "No More Heroes 2",
+  "status": "backlog"
  },
  {
-  "title": "No More Heroes 3",
   "platform": "PS5",
   "series": "No More Heroes",
   "hours": 16.5,
@@ -2322,12 +2321,12 @@
   "bought": "2023-07-14",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "No More Heroes 3",
+  "status": "backlog"
  },
  {
-  "title": "Octopath Traveler II",
   "platform": "Switch",
   "series": "Octopath Traveler",
   "hours": 83,
@@ -2335,12 +2334,12 @@
   "bought": "2023-02-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Octopath Traveler II",
+  "status": "backlog"
  },
  {
-  "title": "Ori and the Blind Forest",
   "platform": "Switch",
   "series": "Ori",
   "hours": 11,
@@ -2348,12 +2347,12 @@
   "bought": "2020-06-10",
   "started": "2024-04-17",
   "completed": "2024-04-20",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ori and the Blind Forest",
+  "status": "done"
  },
  {
-  "title": "Ori and the Wills of the Wisps",
   "platform": "Switch",
   "series": "Ori",
   "hours": 15.5,
@@ -2361,12 +2360,12 @@
   "bought": "2023-10-14",
   "started": "2024-10-25",
   "completed": "2024-12-18",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ori and the Wills of the Wisps",
+  "status": "done"
  },
  {
-  "title": "Pac-Man World: Re-PAC",
   "platform": "PS5",
   "series": "Pac-Man",
   "hours": 7,
@@ -2374,12 +2373,12 @@
   "bought": "2025-10-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Pac-Man World: Re-PAC",
+  "status": "backlog"
  },
  {
-  "title": "Pac-Man World 2: Re-PAC",
   "platform": "PS5",
   "series": "Pac-Man",
   "hours": 11.5,
@@ -2387,12 +2386,12 @@
   "bought": "2025-11-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Pac-Man World 2: Re-PAC",
+  "status": "backlog"
  },
  {
-  "title": "Paper Mario: Origami King",
   "platform": "Switch",
   "series": "Paper Mario",
   "hours": 32.5,
@@ -2400,12 +2399,12 @@
   "bought": "2021-11-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Paper Mario: Origami King",
+  "status": "backlog"
  },
  {
-  "title": "Paper Mario: Thousand Year Door",
   "platform": "Switch",
   "series": "Paper Mario",
   "hours": 38,
@@ -2413,12 +2412,12 @@
   "bought": "2025-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Paper Mario: Thousand Year Door",
+  "status": "backlog"
  },
  {
-  "title": "Persona 3 Portable",
   "platform": "Switch",
   "series": "Persona",
   "hours": 81,
@@ -2426,12 +2425,12 @@
   "bought": "2023-01-19",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Persona 3 Portable",
+  "status": "backlog"
  },
  {
-  "title": "Persona 3 Reload",
   "platform": "PS5",
   "series": "Persona",
   "hours": 84,
@@ -2439,12 +2438,12 @@
   "bought": "2024-02-02",
   "started": "2024-10-30",
   "completed": "2024-12-17",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Persona 3 Reload",
+  "status": "done"
  },
  {
-  "title": "Persona 4 Revival",
   "platform": "PS5",
   "series": "Persona",
   "hours": "",
@@ -2452,12 +2451,12 @@
   "bought": "2027-02-18",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Persona 4 Revival",
+  "status": "backlog"
  },
  {
-  "title": "Persona 5 Tactica",
   "platform": "PS5",
   "series": "Persona",
   "hours": 30.5,
@@ -2465,12 +2464,12 @@
   "bought": "2024-02-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Persona 5 Tactica",
+  "status": "backlog"
  },
  {
-  "title": "Pokemon Legends Arceus",
   "platform": "Switch",
   "series": "Pokemon",
   "hours": 44.5,
@@ -2478,12 +2477,12 @@
   "bought": "2022-02-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Pokemon Legends Arceus",
+  "status": "backlog"
  },
  {
-  "title": "Pokemon Violet",
   "platform": "Switch",
   "series": "Pokemon",
   "hours": 34.5,
@@ -2491,12 +2490,12 @@
   "bought": "2022-11-18",
   "started": "2022-11-18",
   "completed": "2022-12-09",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Pokemon Violet",
+  "status": "done"
  },
  {
-  "title": "Portal",
   "platform": "PC",
   "series": "Portal",
   "hours": 5,
@@ -2504,12 +2503,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Portal",
+  "status": "backlog"
  },
  {
-  "title": "Portal 2",
   "platform": "PC",
   "series": "Portal",
   "hours": 13.5,
@@ -2517,12 +2516,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Portal 2",
+  "status": "backlog"
  },
  {
-  "title": "Prince of Persia: The Lost Crown",
   "platform": "PS5",
   "series": "Prince of Persia",
   "hours": 23.5,
@@ -2530,12 +2529,12 @@
   "bought": "2024-10-08",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Prince of Persia: The Lost Crown",
+  "status": "backlog"
  },
  {
-  "title": "Professor Layton and the Curious Village",
   "platform": "DS",
   "series": "Professor Layton",
   "hours": 13.5,
@@ -2543,12 +2542,12 @@
   "bought": "2023-04-26",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Professor Layton and the Curious Village",
+  "status": "backlog"
  },
  {
-  "title": "Psychoauts",
   "platform": "PC",
   "series": "Psychonauts",
   "hours": 15.5,
@@ -2556,12 +2555,12 @@
   "bought": "2018-12-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Psychoauts",
+  "status": "backlog"
  },
  {
-  "title": "Red Dead Redepmption",
   "platform": "PS4",
   "series": "Red Dead Redemption",
   "hours": 26,
@@ -2569,12 +2568,12 @@
   "bought": "2024-11-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Red Dead Redepmption",
+  "status": "backlog"
  },
  {
-  "title": "Red Dead Redemption 2",
   "platform": "PS4",
   "series": "Red Dead Redemption",
   "hours": 83,
@@ -2582,12 +2581,12 @@
   "bought": "2021-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Red Dead Redemption 2",
+  "status": "backlog"
  },
  {
-  "title": "Resident Evil 2",
   "platform": "PS5",
   "series": "Resident Evil",
   "hours": 15.5,
@@ -2595,12 +2594,12 @@
   "bought": "2025-05-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Resident Evil 2",
+  "status": "backlog"
  },
  {
-  "title": "Resident Evil 3",
   "platform": "PS5",
   "series": "Resident Evil",
   "hours": 7.5,
@@ -2608,12 +2607,12 @@
   "bought": "2025-05-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Resident Evil 3",
+  "status": "backlog"
  },
  {
-  "title": "Resident Evil 4 Remake",
   "platform": "PS5",
   "series": "Resident Evil",
   "hours": 21.5,
@@ -2621,12 +2620,12 @@
   "bought": "2024-10-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Resident Evil 4 Remake",
+  "status": "backlog"
  },
  {
-  "title": "Resident Evil 7: Gold Edition",
   "platform": "PS5",
   "series": "Resident Evil",
   "hours": 16.5,
@@ -2634,12 +2633,12 @@
   "bought": "2025-04-29",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Resident Evil 7: Gold Edition",
+  "status": "backlog"
  },
  {
-  "title": "Rewrite+",
   "platform": "PC",
   "series": "Key",
   "hours": 50.5,
@@ -2647,12 +2646,12 @@
   "bought": "2025-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Rewrite+",
+  "status": "backlog"
  },
  {
-  "title": "Rewrite Harvest festa!",
   "platform": "PC",
   "series": "Key",
   "hours": 26,
@@ -2660,12 +2659,12 @@
   "bought": "2025-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Rewrite Harvest festa!",
+  "status": "backlog"
  },
  {
-  "title": "Ratchet & Clank Collection",
   "platform": "PS3",
   "series": "Ratchet & Clank",
   "hours": 46,
@@ -2673,12 +2672,12 @@
   "bought": "2026-04-20",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ratchet & Clank Collection",
+  "status": "backlog"
  },
  {
-  "title": "Ratchet & Clank: Rift Apart",
   "platform": "PS5",
   "series": "Ratchet & Clank",
   "hours": 14.5,
@@ -2686,12 +2685,12 @@
   "bought": "2024-09-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ratchet & Clank: Rift Apart",
+  "status": "backlog"
  },
  {
-  "title": "Returnal",
   "platform": "PS5",
   "series": "",
   "hours": 30.5,
@@ -2699,12 +2698,12 @@
   "bought": "2022-11-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Returnal",
+  "status": "backlog"
  },
  {
-  "title": "Romancing Saga 2: Revenge of the Seven",
   "platform": "PS5",
   "series": "SaGa",
   "hours": 55.5,
@@ -2712,12 +2711,12 @@
   "bought": "2025-04-16",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Romancing Saga 2: Revenge of the Seven",
+  "status": "backlog"
  },
  {
-  "title": "Rockman EXE Operate Shooting Star",
   "platform": "DS",
   "series": "Mega Man",
   "hours": 14.5,
@@ -2725,12 +2724,12 @@
   "bought": "2025-04-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Rockman EXE Operate Shooting Star",
+  "status": "backlog"
  },
  {
-  "title": "Saros",
   "platform": "PS5",
   "series": "",
   "hours": 22.5,
@@ -2738,12 +2737,12 @@
   "bought": "2026-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Saros",
+  "status": "backlog"
  },
  {
-  "title": "Scarlet Nexus",
   "platform": "PS5",
   "series": "",
   "hours": 35.5,
@@ -2751,12 +2750,12 @@
   "bought": "2023-08-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Scarlet Nexus",
+  "status": "backlog"
  },
  {
-  "title": "Shin Megami Tensei: Devil Survivor Overclocked",
   "platform": "3DS",
   "series": "Shin Megami Tensei",
   "hours": 55.5,
@@ -2764,12 +2763,12 @@
   "bought": "2023-04-27",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Shin Megami Tensei: Devil Survivor Overclocked",
+  "status": "backlog"
  },
  {
-  "title": "Shin Megami Tensei III Nocturne HD",
   "platform": "PS4",
   "series": "Shin Megami Tensei",
   "hours": 62,
@@ -2777,12 +2776,12 @@
   "bought": "2024-12-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Shin Megami Tensei III Nocturne HD",
+  "status": "backlog"
  },
  {
-  "title": "Shin Megami Tensei IV",
   "platform": "3DS",
   "series": "Shin Megami Tensei",
   "hours": 62,
@@ -2790,12 +2789,12 @@
   "bought": "2023-04-27",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Shin Megami Tensei IV",
+  "status": "backlog"
  },
  {
-  "title": "Shin Megami Tensei V",
   "platform": "Switch",
   "series": "Shin Megami Tensei",
   "hours": 69,
@@ -2803,12 +2802,12 @@
   "bought": "2021-11-11",
   "started": "",
   "completed": "",
-  "status": "dropped",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Shin Megami Tensei V",
+  "status": "dropped"
  },
  {
-  "title": "Shin Megami Tensei V: Vengance",
   "platform": "PS5",
   "series": "Shin Megami Tensei",
   "hours": 68,
@@ -2816,12 +2815,12 @@
   "bought": "2024-11-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Shin Megami Tensei V: Vengance",
+  "status": "backlog"
  },
  {
-  "title": "Split Fiction",
   "platform": "PS5",
   "series": "",
   "hours": 15,
@@ -2829,12 +2828,12 @@
   "bought": "2026-11-16",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Split Fiction",
+  "status": "backlog"
  },
  {
-  "title": "Spider Man 2",
   "platform": "PS5",
   "series": "Spider Man",
   "hours": 19.5,
@@ -2842,12 +2841,12 @@
   "bought": "2023-10-20",
   "started": "2023-10-20",
   "completed": "2023-10-28",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Spider Man 2",
+  "status": "done"
  },
  {
-  "title": "Stranger of Paradise Final Fantasy Origin",
   "platform": "PS5",
   "series": "Final Fantasy",
   "hours": 29.5,
@@ -2855,12 +2854,12 @@
   "bought": "2023-10-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Stranger of Paradise Final Fantasy Origin",
+  "status": "backlog"
  },
  {
-  "title": "Stella Glow",
   "platform": "3DS",
   "series": "",
   "hours": 56,
@@ -2868,12 +2867,12 @@
   "bought": "2023-04-26",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Stella Glow",
+  "status": "backlog"
  },
  {
-  "title": "Stellar Blade",
   "platform": "PS5",
   "series": "",
   "hours": 37.5,
@@ -2881,12 +2880,12 @@
   "bought": "2025-11-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Stellar Blade",
+  "status": "backlog"
  },
  {
-  "title": "Sonic x Shadow Generations",
   "platform": "PS5",
   "series": "Sonic",
   "hours": 11,
@@ -2894,12 +2893,12 @@
   "bought": "2025-11-30",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Sonic x Shadow Generations",
+  "status": "backlog"
  },
  {
-  "title": "Sonic Generations",
   "platform": "PC",
   "series": "Sonic",
   "hours": 10.5,
@@ -2907,12 +2906,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "dropped",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Sonic Generations",
+  "status": "dropped"
  },
  {
-  "title": "Sonic Fronteirs",
   "platform": "PS5",
   "series": "Sonic",
   "hours": 21.5,
@@ -2920,12 +2919,12 @@
   "bought": "2024-07-17",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Sonic Fronteirs",
+  "status": "backlog"
  },
  {
-  "title": "Sonic Superstars",
   "platform": "PS5",
   "series": "Sonic",
   "hours": 9.5,
@@ -2933,12 +2932,12 @@
   "bought": "2026-02-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Sonic Superstars",
+  "status": "backlog"
  },
  {
-  "title": "Soul Hackers 2",
   "platform": "PS5",
   "series": "Shin Megami Tensei",
   "hours": 48,
@@ -2946,12 +2945,12 @@
   "bought": "2022-11-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Soul Hackers 2",
+  "status": "backlog"
  },
  {
-  "title": "Splatoon Raiders",
   "platform": "Switch",
   "series": "Splatoon",
   "hours": 21,
@@ -2959,12 +2958,12 @@
   "bought": "2026-07-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Splatoon Raiders",
+  "status": "backlog"
  },
  {
-  "title": "Spyro Reginited Trilogy",
   "platform": "Switch",
   "series": "Spyro",
   "hours": 26.5,
@@ -2972,12 +2971,12 @@
   "bought": "2019-12-25",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Spyro Reginited Trilogy",
+  "status": "backlog"
  },
  {
-  "title": "Star Ocean: The Divine Force",
   "platform": "PS5",
   "series": "Star Ocean",
   "hours": 47,
@@ -2985,12 +2984,12 @@
   "bought": "2023-10-16",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Star Ocean: The Divine Force",
+  "status": "backlog"
  },
  {
-  "title": "Star Ocean: The Second Story R",
   "platform": "PS5",
   "series": "Star Ocean",
   "hours": 34,
@@ -2998,12 +2997,12 @@
   "bought": "2026-06-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Star Ocean: The Second Story R",
+  "status": "backlog"
  },
  {
-  "title": "Star Wars Jedi Fallen Order",
   "platform": "PS5",
   "series": "",
   "hours": 22,
@@ -3011,12 +3010,12 @@
   "bought": "2021-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Star Wars Jedi Fallen Order",
+  "status": "backlog"
  },
  {
-  "title": "Star Wars Jedi Survivor",
   "platform": "PS5",
   "series": "",
   "hours": 33.5,
@@ -3024,12 +3023,12 @@
   "bought": "2024-11-29",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Star Wars Jedi Survivor",
+  "status": "backlog"
  },
  {
-  "title": "Stray",
   "platform": "PS5",
   "series": "",
   "hours": 6.5,
@@ -3037,12 +3036,12 @@
   "bought": "2024-04-13",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Stray",
+  "status": "backlog"
  },
  {
-  "title": "Steam World Dig 2",
   "platform": "PC",
   "series": "Steam World",
   "hours": 10,
@@ -3050,12 +3049,12 @@
   "bought": "",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Steam World Dig 2",
+  "status": "backlog"
  },
  {
-  "title": "Suikoden I & II HD Remaster",
   "platform": "PS5",
   "series": "Suikoden",
   "hours": 50,
@@ -3063,12 +3062,12 @@
   "bought": "2025-11-30",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Suikoden I & II HD Remaster",
+  "status": "backlog"
  },
  {
-  "title": "Super Mario Wonder",
   "platform": "Switch",
   "series": "Super Mario",
   "hours": 11.5,
@@ -3076,12 +3075,12 @@
   "bought": "2023-10-21",
   "started": "2023-12-01",
   "completed": "2023-12-08",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Super Mario Wonder",
+  "status": "done"
  },
  {
-  "title": "Super Mario 3D All Stars",
   "platform": "Switch",
   "series": "Super Mario",
   "hours": 49,
@@ -3089,12 +3088,12 @@
   "bought": "2020-09-18",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Super Mario 3D All Stars",
+  "status": "backlog"
  },
  {
-  "title": "Super Mario RPG",
   "platform": "Switch",
   "series": "Super Mario",
   "hours": 14.5,
@@ -3102,12 +3101,12 @@
   "bought": "2024-11-19",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Super Mario RPG",
+  "status": "backlog"
  },
  {
-  "title": "Super Monkey Ball Banana Mania",
   "platform": "Switch",
   "series": "Monkey Ball",
   "hours": 12.5,
@@ -3115,12 +3114,12 @@
   "bought": "2022-11-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Super Monkey Ball Banana Mania",
+  "status": "backlog"
  },
  {
-  "title": "Super Monkey Ball Banana Rumble",
   "platform": "Switch",
   "series": "Monkey Ball",
   "hours": 7,
@@ -3128,12 +3127,12 @@
   "bought": "2024-11-23",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Super Monkey Ball Banana Rumble",
+  "status": "backlog"
  },
  {
-  "title": "Super Robot Wars V",
   "platform": "Switch",
   "series": "Super Robot Wars",
   "hours": 57,
@@ -3141,12 +3140,12 @@
   "bought": "2025-04-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Super Robot Wars V",
+  "status": "backlog"
  },
  {
-  "title": "Taiko no Tatsujin: Rhythm Festival",
   "platform": "Switch",
   "series": "Taiko no Tatsujin",
   "hours": 10.5,
@@ -3154,12 +3153,12 @@
   "bought": "2023-08-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Taiko no Tatsujin: Rhythm Festival",
+  "status": "backlog"
  },
  {
-  "title": "Taiko no Tatsujin: Rhythmic Adventure Pack",
   "platform": "Switch",
   "series": "Taiko no Tatsujin",
   "hours": 15,
@@ -3167,12 +3166,12 @@
   "bought": "2025-04-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Taiko no Tatsujin: Rhythmic Adventure Pack",
+  "status": "backlog"
  },
  {
-  "title": "Tales of Graces f Remastered",
   "platform": "PS5",
   "series": "Tales",
   "hours": 55,
@@ -3180,12 +3179,12 @@
   "bought": "2025-10-12",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Tales of Graces f Remastered",
+  "status": "backlog"
  },
  {
-  "title": "Tales of Xillia Remastered",
   "platform": "PS5",
   "series": "Tales",
   "hours": 40,
@@ -3193,12 +3192,12 @@
   "bought": "2026-02-27",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Tales of Xillia Remastered",
+  "status": "backlog"
  },
  {
-  "title": "Tomb Raider",
   "platform": "PC",
   "series": "Tomb Raider",
   "hours": 15.5,
@@ -3206,12 +3205,12 @@
   "bought": "",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Tomb Raider",
+  "status": "backlog"
  },
  {
-  "title": "The Binding of Issac: Rebirth",
   "platform": "PC",
   "series": "",
   "hours": 50,
@@ -3219,12 +3218,12 @@
   "bought": "2026-07-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "The Binding of Issac: Rebirth",
+  "status": "backlog"
  },
  {
-  "title": "The Blood of Dawnwalker",
   "platform": "PS5",
   "series": "",
   "hours": 36,
@@ -3232,12 +3231,12 @@
   "bought": "2026-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "The Blood of Dawnwalker",
+  "status": "backlog"
  },
  {
-  "title": "The Walking Dead: The Telltale Definitive Series",
   "platform": "PS4",
   "series": "",
   "hours": 46,
@@ -3245,12 +3244,12 @@
   "bought": "2024-10-21",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "The Walking Dead: The Telltale Definitive Series",
+  "status": "backlog"
  },
  {
-  "title": "The Hundred Line: Last Defense Academy",
   "platform": "Switch",
   "series": "",
   "hours": 66,
@@ -3258,12 +3257,12 @@
   "bought": "2025-06-09",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "The Hundred Line: Last Defense Academy",
+  "status": "backlog"
  },
  {
-  "title": "The Shell Part I",
   "platform": "PC",
   "series": "Kara no Shoujo",
   "hours": 23.5,
@@ -3271,12 +3270,12 @@
   "bought": "2025-10-04",
   "started": "",
   "completed": "",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "The Shell Part I",
+  "status": "done"
  },
  {
-  "title": "The Shell Part II",
   "platform": "PC",
   "series": "Kara no Shoujo",
   "hours": 46,
@@ -3284,12 +3283,12 @@
   "bought": "2025-10-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "The Shell Part II",
+  "status": "backlog"
  },
  {
-  "title": "The Shell Part III",
   "platform": "PC",
   "series": "Kara no Shoujo",
   "hours": 29,
@@ -3297,12 +3296,12 @@
   "bought": "2025-10-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "The Shell Part III",
+  "status": "backlog"
  },
  {
-  "title": "Tokyo Mirage Sessions #FE Encore",
   "platform": "Switch",
   "series": "",
   "hours": 50,
@@ -3310,12 +3309,12 @@
   "bought": "2022-02-15",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Tokyo Mirage Sessions #FE Encore",
+  "status": "backlog"
  },
  {
-  "title": "Trials of Mana",
   "platform": "PS4",
   "series": "Mana Series",
   "hours": 27,
@@ -3323,12 +3322,12 @@
   "bought": "2021-07-01",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Trials of Mana",
+  "status": "backlog"
  },
  {
-  "title": "Triangle Stategy",
   "platform": "Switch",
   "series": "",
   "hours": 48.5,
@@ -3336,12 +3335,12 @@
   "bought": "2022-03-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Triangle Stategy",
+  "status": "backlog"
  },
  {
-  "title": "Troubleshooter: Abandoned Children",
   "platform": "PC",
   "series": "",
   "hours": 109,
@@ -3349,12 +3348,12 @@
   "bought": "2024-07-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Troubleshooter: Abandoned Children",
+  "status": "backlog"
  },
  {
-  "title": "Tsukuhime: A Piece of Blue Glass",
   "platform": "Switch",
   "series": "",
   "hours": 52,
@@ -3362,12 +3361,12 @@
   "bought": "2025-07-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Tsukuhime: A Piece of Blue Glass",
+  "status": "backlog"
  },
  {
-  "title": "Uncharted: Legacy of Thieves Collection",
   "platform": "PS5",
   "series": "Uncharted",
   "hours": 25.5,
@@ -3375,12 +3374,12 @@
   "bought": "2026-07-29",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Uncharted: Legacy of Thieves Collection",
+  "status": "backlog"
  },
  {
-  "title": "Uncharted Nathan Drake Collection",
   "platform": "PS4",
   "series": "Uncharted",
   "hours": 30.5,
@@ -3388,12 +3387,12 @@
   "bought": "2016-12-26",
   "started": "",
   "completed": "",
-  "status": "dropped",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Uncharted Nathan Drake Collection",
+  "status": "dropped"
  },
  {
-  "title": "Undertale",
   "platform": "PC",
   "series": "",
   "hours": 11,
@@ -3401,12 +3400,12 @@
   "bought": "2017-07-04",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Undertale",
+  "status": "backlog"
  },
  {
-  "title": "Unicorn Overlord",
   "platform": "PS5",
   "series": "",
   "hours": 62,
@@ -3414,12 +3413,12 @@
   "bought": "2024-07-22",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Unicorn Overlord",
+  "status": "backlog"
  },
  {
-  "title": "Utawarerumono: Prelude to the Fallen",
   "platform": "PS4",
   "series": "Utawarerumono",
   "hours": 40,
@@ -3427,12 +3426,12 @@
   "bought": "2024-12-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Utawarerumono: Prelude to the Fallen",
+  "status": "backlog"
  },
  {
-  "title": "Utawarerumono: Mask of Truth",
   "platform": "PS4",
   "series": "Utawarerumono",
   "hours": 65.5,
@@ -3440,12 +3439,12 @@
   "bought": "2024-12-03",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Utawarerumono: Mask of Truth",
+  "status": "backlog"
  },
  {
-  "title": "Valkyria Chronicles",
   "platform": "Switch",
   "series": "Valkyria Chronicles",
   "hours": 38.5,
@@ -3453,12 +3452,12 @@
   "bought": "2020-04-07",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Valkyria Chronicles",
+  "status": "backlog"
  },
  {
-  "title": "Valkyrie Elysium",
   "platform": "PS5",
   "series": "Valkyrie Profile",
   "hours": 19,
@@ -3466,12 +3465,12 @@
   "bought": "2023-10-16",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Valkyrie Elysium",
+  "status": "backlog"
  },
  {
-  "title": "Witcher: Enhanced Edition",
   "platform": "PC",
   "series": "Witcher",
   "hours": 46,
@@ -3479,12 +3478,12 @@
   "bought": "2024-07-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Witcher: Enhanced Edition",
+  "status": "backlog"
  },
  {
-  "title": "Witcher 2: Assasins of Kings",
   "platform": "Xbox 360",
   "series": "Witcher",
   "hours": 34.5,
@@ -3492,12 +3491,12 @@
   "bought": "2023-03-27",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Witcher 2: Assasins of Kings",
+  "status": "backlog"
  },
  {
-  "title": "Witch on the Holy Night",
   "platform": "Switch",
   "series": "",
   "hours": 26,
@@ -3505,12 +3504,12 @@
   "bought": "2023-02-03",
   "started": "2026-04-19",
   "completed": "2026-05-01",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Witch on the Holy Night",
+  "status": "done"
  },
  {
-  "title": "Wonderful Everyday - Down the Rabbit-Hole",
   "platform": "PC",
   "series": "",
   "hours": 52,
@@ -3518,12 +3517,12 @@
   "bought": "2024-07-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Wonderful Everyday - Down the Rabbit-Hole",
+  "status": "backlog"
  },
  {
-  "title": "Xanadu Next",
   "platform": "PC",
   "series": "",
   "hours": 19,
@@ -3531,12 +3530,12 @@
   "bought": "2024-07-11",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Xanadu Next",
+  "status": "backlog"
  },
  {
-  "title": "Xenoblade 3",
   "platform": "Switch",
   "series": "Xenoblade",
   "hours": 98,
@@ -3544,12 +3543,12 @@
   "bought": "2022-07-29",
   "started": "2022-07-28",
   "completed": "2022-09-04",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Xenoblade 3",
+  "status": "done"
  },
  {
-  "title": "Xenoblade X",
   "platform": "Wii U",
   "series": "Xenoblade",
   "hours": 107,
@@ -3557,12 +3556,12 @@
   "bought": "2015-12-31",
   "started": "",
   "completed": "",
-  "status": "dropped",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Xenoblade X",
+  "status": "dropped"
  },
  {
-  "title": "Xenoblade X: Definitive Edition",
   "platform": "Switch",
   "series": "Xenoblade",
   "hours": 82,
@@ -3570,12 +3569,12 @@
   "bought": "2025-03-20",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Xenoblade X: Definitive Edition",
+  "status": "backlog"
  },
  {
-  "title": "Yakuza 0",
   "platform": "PS4",
   "series": "Yakuza",
   "hours": 64,
@@ -3583,12 +3582,12 @@
   "bought": "2020-12-26",
   "started": "2025-01-12",
   "completed": "2025-02-12",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yakuza 0",
+  "status": "done"
  },
  {
-  "title": "Yakuza Kiwami",
   "platform": "PS4",
   "series": "Yakuza",
   "hours": 33,
@@ -3596,12 +3595,12 @@
   "bought": "2021-11-24",
   "started": "2025-04-14",
   "completed": "2025-05-15",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yakuza Kiwami",
+  "status": "done"
  },
  {
-  "title": "Yakuza Kiwami 2",
   "platform": "PS4",
   "series": "Yakuza",
   "hours": 36.5,
@@ -3609,12 +3608,12 @@
   "bought": "2021-12-25",
   "started": "2025-05-17",
   "completed": "2025-08-22",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yakuza Kiwami 2",
+  "status": "done"
  },
  {
-  "title": "Yakuza 3 Remastered",
   "platform": "PS4",
   "series": "Yakuza",
   "hours": 31.5,
@@ -3622,12 +3621,12 @@
   "bought": "2021-07-18",
   "started": "2025-10-18",
   "completed": "2025-11-21",
-  "status": "done",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yakuza 3 Remastered",
+  "status": "done"
  },
  {
-  "title": "Yakuza Kiwami 3",
   "platform": "PS5",
   "series": "Yakuza",
   "hours": 32.5,
@@ -3635,12 +3634,12 @@
   "bought": "2026-12-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yakuza Kiwami 3",
+  "status": "backlog"
  },
  {
-  "title": "Yakuza 4 Remastered",
   "platform": "PS4",
   "series": "Yakuza",
   "hours": 39.5,
@@ -3648,12 +3647,12 @@
   "bought": "2021-07-18",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yakuza 4 Remastered",
+  "status": "backlog"
  },
  {
-  "title": "Yakuza 5 Remastered",
   "platform": "PS4",
   "series": "Yakuza",
   "hours": 64,
@@ -3661,12 +3660,12 @@
   "bought": "2021-07-18",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yakuza 5 Remastered",
+  "status": "backlog"
  },
  {
-  "title": "Yakuza Like a Dragon",
   "platform": "PS5",
   "series": "Yakuza",
   "hours": 67.5,
@@ -3674,12 +3673,12 @@
   "bought": "2021-11-24",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yakuza Like a Dragon",
+  "status": "backlog"
  },
  {
-  "title": "Yakuza 6",
   "platform": "PS4",
   "series": "Yakuza",
   "hours": 31.5,
@@ -3687,12 +3686,12 @@
   "bought": "2026-01-07",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yakuza 6",
+  "status": "backlog"
  },
  {
-  "title": "Yokai Watch",
   "platform": "3DS",
   "series": "Yokai Watch",
   "hours": 33,
@@ -3700,12 +3699,12 @@
   "bought": "2021-04-27",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yokai Watch",
+  "status": "backlog"
  },
  {
-  "title": "Yokai Watch 4++",
   "platform": "Switch",
   "series": "Yokai Watch",
   "hours": 51.5,
@@ -3713,12 +3712,12 @@
   "bought": "2025-04-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yokai Watch 4++",
+  "status": "backlog"
  },
  {
-  "title": "Yokai Watch Jam: Yo-Kai Academy Y",
   "platform": "Switch",
   "series": "Yokai Watch",
   "hours": 40,
@@ -3726,12 +3725,12 @@
   "bought": "2025-04-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yokai Watch Jam: Yo-Kai Academy Y",
+  "status": "backlog"
  },
  {
-  "title": "Yokai Watch Busters 2",
   "platform": "3DS",
   "series": "Yokai Watch",
   "hours": 34,
@@ -3739,12 +3738,12 @@
   "bought": "2025-04-10",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yokai Watch Busters 2",
+  "status": "backlog"
  },
  {
-  "title": "Yooka Laylee",
   "platform": "Switch",
   "series": "Yooka Laylee",
   "hours": 20.5,
@@ -3752,12 +3751,12 @@
   "bought": "2021-06-07",
   "started": "",
   "completed": "",
-  "status": "dropped",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Yooka Laylee",
+  "status": "dropped"
  },
  {
-  "title": "Ys Origin",
   "platform": "Switch",
   "series": "Ys",
   "hours": 22.5,
@@ -3765,12 +3764,12 @@
   "bought": "2023-04-08",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ys Origin",
+  "status": "backlog"
  },
  {
-  "title": "Ys VI: Ark of Napishtim",
   "platform": "PC",
   "series": "Ys",
   "hours": 13,
@@ -3778,12 +3777,12 @@
   "bought": "2023-02-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ys VI: Ark of Napishtim",
+  "status": "backlog"
  },
  {
-  "title": "Ys: The Oath in Felghana",
   "platform": "PC",
   "series": "Ys",
   "hours": 13.5,
@@ -3791,12 +3790,12 @@
   "bought": "2023-02-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ys: The Oath in Felghana",
+  "status": "backlog"
  },
  {
-  "title": "Ys I & II Chronicles",
   "platform": "PC",
   "series": "Ys",
   "hours": 17,
@@ -3804,12 +3803,12 @@
   "bought": "2023-02-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ys I & II Chronicles",
+  "status": "backlog"
  },
  {
-  "title": "Ys VIII: Lacrimosa of Dana",
   "platform": "PS5",
   "series": "Ys",
   "hours": 50.5,
@@ -3817,12 +3816,12 @@
   "bought": "2023-10-16",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ys VIII: Lacrimosa of Dana",
+  "status": "backlog"
  },
  {
-  "title": "Ys Seven",
   "platform": "PC",
   "series": "Ys",
   "hours": 27.5,
@@ -3830,8 +3829,9 @@
   "bought": "2023-02-02",
   "started": "",
   "completed": "",
-  "status": "backlog",
+  "notes": "",
   "priority": 2,
-  "notes": ""
+  "title": "Ys Seven",
+  "status": "backlog"
  }
 ]
