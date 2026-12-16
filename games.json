@@ -971,7 +971,7 @@
   "completed": "2025-12-11",
   "notes": "",
   "priority": 2,
-  "title": "Fate/Hollow Axtaria",
+  "title": "Fate/Hollow Ataraxia",
   "status": "done"
  },
  {
@@ -3833,5 +3833,18 @@
   "priority": 2,
   "title": "Ys Seven",
   "status": "backlog"
+ },
+ {
+  "title": "Alan Wake's American Nightmare",
+  "platform": "PC",
+  "series": "Remedy Connected Universe",
+  "hours": 4.5,
+  "actual": "",
+  "bought": "2026-12-14",
+  "started": "",
+  "completed": "",
+  "status": "backlog",
+  "priority": 2,
+  "notes": ""
  }
 ]
