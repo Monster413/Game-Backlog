@@ -88,6 +88,7 @@ summary{cursor:pointer;margin-bottom:.2rem}summary:hover{color:var(--ink)}
 .banner{border:2px dashed var(--accent);border-radius:8px;padding:.7rem 1rem;margin-bottom:1.25rem;font-size:.9rem}
 .banner a{color:var(--accent);margin-left:.5rem}
 .view .owner{display:none!important}
+dialog input:disabled,dialog select:disabled,dialog textarea:disabled{opacity:1;color:var(--ink);-webkit-text-fill-color:var(--ink);cursor:default;border-color:var(--muted)}
 </style>
 </head>
 <body>
@@ -103,8 +104,8 @@ summary{cursor:pointer;margin-bottom:.2rem}summary:hover{color:var(--ink)}
     <select id="fPlat" aria-label="Filter by console"></select>
     <select id="fSeries" aria-label="Filter by series"></select>
     <select id="sort" aria-label="Sort games">
-      <option value="oldest">Oldest purchase</option>
       <option value="newest">Newest purchase</option>
+      <option value="oldest">Oldest purchase</option>
       <option value="completed">Recently completed</option>
       <option value="shortest">Shortest first</option>
       <option value="longest">Longest first</option>
@@ -144,7 +145,7 @@ summary{cursor:pointer;margin-bottom:.2rem}summary:hover{color:var(--ink)}
     <label>Notes<textarea name="notes" rows="3" maxlength="500"></textarea></label>
     <div class="end">
       <button type="button" class="btn quiet" id="cancel">Cancel</button>
-      <button class="btn" type="submit">Save game</button>
+      <button class="btn" type="submit" id="saveBtn">Save game</button>
     </div>
   </form>
 </dialog>
@@ -278,22 +279,25 @@ function render(){
         <div class="meta">${[g.platform,g.series,hoursText(g),ageText(g),startText(g),doneText(g)].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join("")}</div>
       </div>
       ${owner?`<select data-id="${g.id}" aria-label="Status for ${esc(g.title)}">${STATUSES.map(([k,l])=>`<option value="${k}"${k===g.status?" selected":""}>${l}</option>`).join("")}</select>`:`<span class="stat">${STATUSES.find(s=>s[0]===g.status)[1]}</span>`}
-      ${owner?`<div class="acts">
+      <div class="acts">${owner?`
         <button class="btn quiet small" data-act="edit" data-id="${g.id}">Edit</button>
-        <button class="btn quiet small" data-act="del" data-id="${g.id}">Delete</button>
-      </div>`:""}
+        <button class="btn quiet small" data-act="del" data-id="${g.id}">Delete</button>`:`
+        <button class="btn quiet small" data-act="view" data-id="${g.id}">View</button>`}
+      </div>
       ${g.notes?`<p class="notes">${esc(g.notes)}</p>`:""}
     </li>`).join("");
 }
 
 const FIELDS=["title","platform","series","hours","actual","bought","started","completed","status","notes"];
-function openDlg(id){
-  editing=id||null;
+function openDlg(id,viewOnly){
+  editing=viewOnly?null:(id||null);
   const f=$("form"),g=games.find(x=>x.id===id)||{...BLANK,title:"",status:"backlog"};
-  $("dlgTitle").textContent=id?"Edit game":"Add game";
-  FIELDS.forEach(k=>f.elements[k].value=g[k]??"");
+  $("dlgTitle").textContent=viewOnly?"Game details":id?"Edit game":"Add game";
+  FIELDS.forEach(k=>{f.elements[k].value=g[k]??"";f.elements[k].disabled=!!viewOnly});
+  $("saveBtn").hidden=!!viewOnly;
+  $("cancel").textContent=viewOnly?"Close":"Cancel";
   $("dlg").showModal();
-  f.elements.title.focus();
+  if(!viewOnly)f.elements.title.focus();
 }
 
 $("statusSel").innerHTML=STATUSES.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");
@@ -301,6 +305,7 @@ $("add").onclick=()=>openDlg();
 $("cancel").onclick=()=>$("dlg").close();
 $("form").onsubmit=e=>{
   e.preventDefault();
+  if(!owner)return;
   const f=e.target.elements,num=v=>v===""?"":+v;
   const data={title:f.title.value.trim(),platform:f.platform.value.trim(),series:f.series.value.trim(),hours:num(f.hours.value),actual:num(f.actual.value),bought:f.bought.value,started:f.started.value,completed:f.completed.value,status:f.status.value,notes:f.notes.value.trim()};
   if(!data.title)return;
@@ -331,7 +336,8 @@ $("by").onclick=e=>{
 $("list").onclick=async e=>{
   const b=e.target.closest("[data-act]");if(!b)return;
   const g=games.find(x=>x.id===b.dataset.id);
-  if(b.dataset.act==="edit")openDlg(g.id);
+  if(b.dataset.act==="view")openDlg(g.id,true);
+  else if(b.dataset.act==="edit")openDlg(g.id);
   else if(confirm(`Delete "${g.title}" from your backlog?`)){
     const {error}=await db.from("games").delete().eq("id",g.id);
     if(error)return fail("Couldn't delete that game.",error);
